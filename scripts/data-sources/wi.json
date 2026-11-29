@@ -2521,13 +2521,13 @@
   },
   {
     "id": "256",
-    "name": "Camera 256",
+    "name": "US 18 at Brookfield Rd",
     "route": "",
     "jurisdiction": "",
     "lat": 43.035994,
     "lng": -88.146371,
-    "image_url": "https://511wi.gov/map/Cctv/256",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1192",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-67-0202/playlist.m3u8"
   },
   {
     "id": "257",
@@ -2911,13 +2911,13 @@
   },
   {
     "id": "295",
-    "name": "Camera 295",
+    "name": "US 12/18 at W of Todd Dr",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/295",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1231",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0161/playlist.m3u8"
   },
   {
     "id": "296",
@@ -2961,13 +2961,13 @@
   },
   {
     "id": "300",
-    "name": "US 12/18 at E of Verona Rd (Flex)",
+    "name": "Camera 300",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/1236",
-    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0156/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/300",
+    "video_url": ""
   },
   {
     "id": "301",
@@ -2991,13 +2991,13 @@
   },
   {
     "id": "303",
-    "name": "Camera 303",
+    "name": "US 12/14 at W of Verona Rd (Flex)",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/303",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1239",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0154/playlist.m3u8"
   },
   {
     "id": "304",
@@ -3041,13 +3041,13 @@
   },
   {
     "id": "308",
-    "name": "US 12/18 at W of Rimrock Rd (Flex)",
+    "name": "Camera 308",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/1244",
-    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0169/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/308",
+    "video_url": ""
   },
   {
     "id": "309",
@@ -3101,13 +3101,13 @@
   },
   {
     "id": "314",
-    "name": "US 12/18 at Fish Hatchery Rd (Flex)",
+    "name": "Camera 314",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/1250",
-    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0164/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/314",
+    "video_url": ""
   },
   {
     "id": "315",

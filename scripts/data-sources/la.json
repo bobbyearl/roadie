@@ -2941,13 +2941,13 @@
   },
   {
     "id": "384",
-    "name": "",
+    "name": "Camera 384",
     "route": "",
     "jurisdiction": "",
     "lat": 30.23348,
     "lng": -92.463776,
-    "image_url": "https://511la.org/map/Cctv/525",
-    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/laf-cam-076.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/384",
+    "video_url": ""
   },
   {
     "id": "385",
@@ -2971,23 +2971,23 @@
   },
   {
     "id": "387",
-    "name": "Camera 387",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.235277,
     "lng": -92.38549,
-    "image_url": "https://511la.org/map/Cctv/387",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/531",
+    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/laf-cam-080.streams/playlist.m3u8"
   },
   {
     "id": "388",
-    "name": "",
+    "name": "Camera 388",
     "route": "",
     "jurisdiction": "",
     "lat": 30.2519,
     "lng": -92.269997,
-    "image_url": "https://511la.org/map/Cctv/533",
-    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/laf-cam-087.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/388",
+    "video_url": ""
   },
   {
     "id": "389",
@@ -3001,13 +3001,13 @@
   },
   {
     "id": "390",
-    "name": "Camera 390",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.246246,
     "lng": -92.929688,
-    "image_url": "https://511la.org/map/Cctv/390",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/537",
+    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/lkc-cam-481.streams/playlist.m3u8"
   },
   {
     "id": "391",
@@ -3041,13 +3041,13 @@
   },
   {
     "id": "394",
-    "name": "",
+    "name": "Camera 394",
     "route": "",
     "jurisdiction": "",
     "lat": 30.243298,
     "lng": -92.631722,
-    "image_url": "https://511la.org/map/Cctv/545",
-    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/lkc-cam-651.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/394",
+    "video_url": ""
   },
   {
     "id": "395",
@@ -3061,13 +3061,13 @@
   },
   {
     "id": "396",
-    "name": "Camera 396",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.492464,
     "lng": -91.163231,
-    "image_url": "https://511la.org/map/Cctv/396",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/549",
+    "video_url": "https://itsstreamingbr.dotd.la.gov/public/br-cam-841.streams/playlist.m3u8"
   },
   {
     "id": "397",

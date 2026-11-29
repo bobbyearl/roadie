@@ -1210,6 +1210,16 @@
     "video_url": ""
   },
   {
+    "id": "683",
+    "name": "FEE N MM 1.3",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 42.718673,
+    "lng": -71.448898,
+    "image_url": "https://newengland511.org/map/Cctv/1291",
+    "video_url": ""
+  },
+  {
     "id": "684",
     "name": "293 N MM 7.5",
     "route": "",
@@ -2921,32 +2931,32 @@
   },
   {
     "id": "1526",
-    "name": "Camera 1526",
+    "name": "I-95 Mile 124 SB (Waterville)",
     "route": "",
     "jurisdiction": "",
     "lat": 44.496805,
     "lng": -69.705078,
-    "image_url": "https://newengland511.org/map/Cctv/1526",
+    "image_url": "https://newengland511.org/map/Cctv/2134",
     "video_url": ""
   },
   {
     "id": "1528",
-    "name": "I-95 Mile 127 NB (Oakland)",
+    "name": "Camera 1528",
     "route": "",
     "jurisdiction": "",
     "lat": 44.553569,
     "lng": -69.676239,
-    "image_url": "https://newengland511.org/map/Cctv/2136",
+    "image_url": "https://newengland511.org/map/Cctv/1528",
     "video_url": ""
   },
   {
     "id": "1530",
-    "name": "Camera 1530",
+    "name": "I-295 Mile 09 NB (Falmouth)",
     "route": "",
     "jurisdiction": "",
     "lat": 43.70396,
     "lng": -70.2565,
-    "image_url": "https://newengland511.org/map/Cctv/1530",
+    "image_url": "https://newengland511.org/map/Cctv/2138",
     "video_url": ""
   },
   {
@@ -2961,12 +2971,12 @@
   },
   {
     "id": "1537",
-    "name": "I-95 Mile 150 SB (Pittsfield)",
+    "name": "Camera 1537",
     "route": "",
     "jurisdiction": "",
     "lat": 44.77132,
     "lng": -69.41069,
-    "image_url": "https://newengland511.org/map/Cctv/2145",
+    "image_url": "https://newengland511.org/map/Cctv/1537",
     "video_url": ""
   },
   {
@@ -2981,22 +2991,22 @@
   },
   {
     "id": "1543",
-    "name": "Camera 1543",
+    "name": "I-95 Mile 191 SB (Orono)",
     "route": "",
     "jurisdiction": "",
     "lat": 44.86223,
     "lng": -68.71454,
-    "image_url": "https://newengland511.org/map/Cctv/1543",
+    "image_url": "https://newengland511.org/map/Cctv/2151",
     "video_url": ""
   },
   {
     "id": "1545",
-    "name": "Camera 1545",
+    "name": "I-95 Mile 108 NB (Augusta)",
     "route": "",
     "jurisdiction": "",
     "lat": 44.296517,
     "lng": -69.807128,
-    "image_url": "https://newengland511.org/map/Cctv/1545",
+    "image_url": "https://newengland511.org/map/Cctv/2153",
     "video_url": ""
   },
   {
@@ -3011,12 +3021,12 @@
   },
   {
     "id": "1560",
-    "name": "Camera 1560",
+    "name": "I-395 Mile 0 WB (Bangor)",
     "route": "",
     "jurisdiction": "",
     "lat": 44.787389,
     "lng": -68.811948,
-    "image_url": "https://newengland511.org/map/Cctv/1560",
+    "image_url": "https://newengland511.org/map/Cctv/2168",
     "video_url": ""
   },
   {
@@ -3031,12 +3041,12 @@
   },
   {
     "id": "1564",
-    "name": "I-295 Mile 05 NB (Portland)",
+    "name": "Camera 1564",
     "route": "",
     "jurisdiction": "",
     "lat": 43.655291,
     "lng": -70.284677,
-    "image_url": "https://newengland511.org/map/Cctv/2172",
+    "image_url": "https://newengland511.org/map/Cctv/1564",
     "video_url": ""
   },
   {
@@ -3051,12 +3061,12 @@
   },
   {
     "id": "1570",
-    "name": "I-295 Mile 17 SB (Yarmouth PTZ)",
+    "name": "Camera 1570",
     "route": "",
     "jurisdiction": "",
     "lat": 43.8085,
     "lng": -70.1652,
-    "image_url": "https://newengland511.org/map/Cctv/2178",
+    "image_url": "https://newengland511.org/map/Cctv/1570",
     "video_url": ""
   },
   {
@@ -3071,12 +3081,12 @@
   },
   {
     "id": "1578",
-    "name": "Rt9 Clifton (RWIS)",
+    "name": "Camera 1578",
     "route": "",
     "jurisdiction": "",
     "lat": 44.820501,
     "lng": -68.467185,
-    "image_url": "https://newengland511.org/map/Cctv/2186",
+    "image_url": "https://newengland511.org/map/Cctv/1578",
     "video_url": ""
   },
   {
@@ -3121,12 +3131,12 @@
   },
   {
     "id": "1583",
-    "name": "95 NN 13.4 CCTV AX T",
+    "name": "Camera 1583",
     "route": "",
     "jurisdiction": "",
     "lat": 43.06178,
     "lng": -70.79777,
-    "image_url": "https://newengland511.org/map/Cctv/2191",
+    "image_url": "https://newengland511.org/map/Cctv/1583",
     "video_url": ""
   },
   {

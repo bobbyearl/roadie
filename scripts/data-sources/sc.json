@@ -8048,5 +8048,85 @@
     "lng": -80.425083,
     "image_url": "https://scdotsnap.us-east-1.skyvdn.com/10546.png",
     "video_url": "https://s20.us-east-1.skyvdn.com/rtplive/10546/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "2452",
+    "name": "US 52/Rivers Ave @ Midlands Park Rd",
+    "route": "US 52",
+    "jurisdiction": "Charleston",
+    "lat": 32.92074,
+    "lng": -80.0302,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/86316.png",
+    "video_url": "https://s19.us-east-1.skyvdn.com/rtplive/86316/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "2457",
+    "name": "US 52 @ Button Hall Rd",
+    "route": "US 52",
+    "jurisdiction": "Charleston",
+    "lat": 33.00371,
+    "lng": -80.0378,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/86137.png",
+    "video_url": "https://s19.us-east-1.skyvdn.com/rtplive/86137/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "2458",
+    "name": "US 52 @ Hollywood Dr",
+    "route": "US 52",
+    "jurisdiction": "Charleston",
+    "lat": 33.01152,
+    "lng": -80.0368,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/86139.png",
+    "video_url": "https://s19.us-east-1.skyvdn.com/rtplive/86139/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "6389",
+    "name": "I-20 E @ MM 62.5",
+    "route": "I-20",
+    "jurisdiction": "Columbia",
+    "lat": 34.023814,
+    "lng": -81.130303,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/10532.png",
+    "video_url": "https://s20.us-east-1.skyvdn.com/rtplive/10532/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "2463",
+    "name": "US 78 @ I-26 EB Ramp Exit 205",
+    "route": "US 78",
+    "jurisdiction": "Charleston",
+    "lat": 32.9794,
+    "lng": -80.0787,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/86334.png",
+    "video_url": "https://s20.us-east-1.skyvdn.com/rtplive/86334/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "2464",
+    "name": "College Park Rd @ I-26 WB Ramp Exit 203",
+    "route": "I-26",
+    "jurisdiction": "Charleston",
+    "lat": 32.99922,
+    "lng": -80.0937,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/86182.png",
+    "video_url": "https://s20.us-east-1.skyvdn.com/rtplive/86182/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "2466",
+    "name": "US 17A @ Beauregard St/Sangaree",
+    "route": "",
+    "jurisdiction": "Charleston",
+    "lat": 33.04113,
+    "lng": -80.1344,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/86109.png",
+    "video_url": "https://s20.us-east-1.skyvdn.com/rtplive/86109/playlist_sfm4s.m3u8"
+  },
+  {
+    "id": "2467",
+    "name": "US 17A @ Rose Court Rd/Farmington Dr",
+    "route": "US 17A",
+    "jurisdiction": "Charleston",
+    "lat": 33.03928,
+    "lng": -80.1432,
+    "image_url": "https://scdotsnap.us-east-1.skyvdn.com/86111.png",
+    "video_url": "https://s20.us-east-1.skyvdn.com/rtplive/86111/playlist_sfm4s.m3u8"
   }
 ]

@@ -36228,5 +36228,15 @@
     "lng": -121.26163,
     "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/183sb99atturner/183sb99atturner.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D10/SJ_SB99_Turner.stream/playlist.m3u8"
+  },
+  {
+    "id": "d4_811",
+    "name": "TV956 -- SR-84 : AT JWO JCT-880",
+    "route": "SR-84",
+    "jurisdiction": "Alameda",
+    "lat": 37.56052,
+    "lng": -122.04072,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tv956sr84atjwojct880/tv956sr84atjwojct880.jpg",
+    "video_url": ""
   }
 ]

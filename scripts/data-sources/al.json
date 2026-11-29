@@ -13963,5 +13963,35 @@
     "lng": -87.00016,
     "image_url": "https://api.algotraffic.com/v4/Cameras/31293/snapshot.jpg",
     "video_url": "https://cdn3.wowza.com/5/R01nenhyVUlBWWk1/tuscumbia-fastly/hvl-cam-67-40.5.stream/playlist.m3u8"
+  },
+  {
+    "id": "30855",
+    "name": "I-20 @ US-78",
+    "route": "I-20",
+    "jurisdiction": "Jefferson",
+    "lat": 33.553523999999996,
+    "lng": -86.57535,
+    "image_url": "https://api.algotraffic.com/v4/Cameras/30855/snapshot.jpg",
+    "video_url": "https://cdn3.wowza.com/5/a1dpQ3BEeW15ZE1l/bhm-fastly/bhm-cam-20-141.2.stream/playlist.m3u8"
+  },
+  {
+    "id": "31471",
+    "name": "I-65 @ MP 228.3",
+    "route": "I-65",
+    "jurisdiction": "Shelby",
+    "lat": 33.1034,
+    "lng": -86.73996,
+    "image_url": "https://api.algotraffic.com/v4/Cameras/31471/snapshot.jpg",
+    "video_url": "https://cdn3.wowza.com/5/a1dpQ3BEeW15ZE1l/bhm-fastly/bhm-cam-65-228.3.stream/playlist.m3u8"
+  },
+  {
+    "id": "31472",
+    "name": "I-65 @ MP 228.9",
+    "route": "I-65",
+    "jurisdiction": "Shelby",
+    "lat": 33.11088,
+    "lng": -86.74041,
+    "image_url": "https://api.algotraffic.com/v4/Cameras/31472/snapshot.jpg",
+    "video_url": "https://cdn3.wowza.com/5/a1dpQ3BEeW15ZE1l/bhm-fastly/bhm-cam-65-228.9.stream/playlist.m3u8"
   }
 ]
