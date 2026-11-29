@@ -2961,22 +2961,22 @@
   },
   {
     "id": "563",
-    "name": "Franklin &amp; TenMile",
+    "name": "Camera 563",
     "route": "",
     "jurisdiction": "",
     "lat": 43.60458,
     "lng": -116.433495,
-    "image_url": "https://511.idaho.gov/map/Cctv/760",
+    "image_url": "https://511.idaho.gov/map/Cctv/563",
     "video_url": ""
   },
   {
     "id": "564",
-    "name": "Franklin &amp; Linder",
+    "name": "Camera 564",
     "route": "",
     "jurisdiction": "",
     "lat": 43.604553,
     "lng": -116.41344,
-    "image_url": "https://511.idaho.gov/map/Cctv/761",
+    "image_url": "https://511.idaho.gov/map/Cctv/564",
     "video_url": ""
   },
   {
@@ -3061,12 +3061,12 @@
   },
   {
     "id": "573",
-    "name": "Camera 573",
+    "name": "SH-44 Glenwood &amp; Riverside",
     "route": "",
     "jurisdiction": "",
     "lat": 43.65938,
     "lng": -116.279594,
-    "image_url": "https://511.idaho.gov/map/Cctv/573",
+    "image_url": "https://511.idaho.gov/map/Cctv/770",
     "video_url": ""
   },
   {
@@ -3101,12 +3101,12 @@
   },
   {
     "id": "577",
-    "name": "Camera 577",
+    "name": "Ustick - Locust Grove",
     "route": "",
     "jurisdiction": "",
     "lat": 43.633923,
     "lng": -116.37478,
-    "image_url": "https://511.idaho.gov/map/Cctv/577",
+    "image_url": "https://511.idaho.gov/map/Cctv/774",
     "video_url": ""
   },
   {
@@ -4557,6 +4557,16 @@
     "lat": 44.067314,
     "lng": -111.45642,
     "image_url": "https://511.idaho.gov/map/Cctv/776",
+    "video_url": ""
+  },
+  {
+    "id": "777",
+    "name": "Camera 777",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 47.752716,
+    "lng": -117.002398,
+    "image_url": "https://511.idaho.gov/map/Cctv/777",
     "video_url": ""
   }
 ]

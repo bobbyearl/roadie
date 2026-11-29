@@ -5608,5 +5608,15 @@
     "lng": -90.749241,
     "image_url": "https://layers.idrivearkansas.com/cameras/879.jpg",
     "video_url": ""
+  },
+  {
+    "id": "883",
+    "name": "Hwy 65 at Rocky Top Rd.",
+    "route": "65",
+    "jurisdiction": "U.S. Highway",
+    "lat": 36.05482,
+    "lng": -92.82048,
+    "image_url": "https://layers.idrivearkansas.com/cameras/883.jpg",
+    "video_url": ""
   }
 ]

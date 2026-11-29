@@ -50228,5 +50228,105 @@
     "lng": -81.616401,
     "image_url": "https://fl511.com/map/Cctv/6068",
     "video_url": ""
+  },
+  {
+    "id": "6069",
+    "name": "Camera 6069",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.714813,
+    "lng": -81.04027,
+    "image_url": "https://fl511.com/map/Cctv/6069",
+    "video_url": ""
+  },
+  {
+    "id": "6070",
+    "name": "Camera 6070",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.715703,
+    "lng": -81.04027,
+    "image_url": "https://fl511.com/map/Cctv/6070",
+    "video_url": ""
+  },
+  {
+    "id": "6071",
+    "name": "Camera 6071",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.370001,
+    "lng": -80.863748,
+    "image_url": "https://fl511.com/map/Cctv/6071",
+    "video_url": ""
+  },
+  {
+    "id": "6072",
+    "name": "Camera 6072",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.369001,
+    "lng": -80.863748,
+    "image_url": "https://fl511.com/map/Cctv/6072",
+    "video_url": ""
+  },
+  {
+    "id": "6073",
+    "name": "Camera 6073",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 29.148813,
+    "lng": -81.112137,
+    "image_url": "https://fl511.com/map/Cctv/6073",
+    "video_url": ""
+  },
+  {
+    "id": "6074",
+    "name": "Camera 6074",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 29.149723,
+    "lng": -81.112137,
+    "image_url": "https://fl511.com/map/Cctv/6074",
+    "video_url": ""
+  },
+  {
+    "id": "6075",
+    "name": "Camera 6075",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.543712,
+    "lng": -80.929662,
+    "image_url": "https://fl511.com/map/Cctv/6075",
+    "video_url": ""
+  },
+  {
+    "id": "6076",
+    "name": "Camera 6076",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.550821,
+    "lng": -80.88008,
+    "image_url": "https://fl511.com/map/Cctv/6076",
+    "video_url": ""
+  },
+  {
+    "id": "6077",
+    "name": "Camera 6077",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.7164802949586,
+    "lng": -81.0533271288355,
+    "image_url": "https://fl511.com/map/Cctv/6077",
+    "video_url": ""
+  },
+  {
+    "id": "6078",
+    "name": "Camera 6078",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 28.7164802949586,
+    "lng": -81.0533271288355,
+    "image_url": "https://fl511.com/map/Cctv/6078",
+    "video_url": ""
   }
 ]
