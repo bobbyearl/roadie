@@ -786,7 +786,7 @@
     "jurisdiction": "NB",
     "lat": 42.51124,
     "lng": -71.25224,
-    "image_url": "https://public.carsprogram.org/cameras/MA/406602-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/406602-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -856,7 +856,7 @@
     "jurisdiction": "NB",
     "lat": 42.37324,
     "lng": -71.06934,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1609-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1609-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -1356,7 +1356,7 @@
     "jurisdiction": "EB",
     "lat": 42.34413,
     "lng": -71.06115,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1501-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1501-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -1386,7 +1386,7 @@
     "jurisdiction": "SB",
     "lat": 42.01703,
     "lng": -71.23935,
-    "image_url": "https://public.carsprogram.org/cameras/MA/435578-fullJpeg.jpg",
+    "image_url": "https://public.carsprogram.org/cameras/MA/ma-unavailable.png",
     "video_url": ""
   },
   {
@@ -2336,7 +2336,7 @@
     "jurisdiction": "NB",
     "lat": 42.33692,
     "lng": -71.06493,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1500-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1500-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -4006,7 +4006,7 @@
     "jurisdiction": "SB",
     "lat": 42.47776,
     "lng": -71.21644,
-    "image_url": "https://public.carsprogram.org/cameras/MA/406560-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/406560-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -4776,7 +4776,7 @@
     "jurisdiction": "SB",
     "lat": 42.48997,
     "lng": -71.19176,
-    "image_url": "https://public.carsprogram.org/cameras/MA/406569-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/406569-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -5216,7 +5216,7 @@
     "jurisdiction": "WB",
     "lat": 42.35128,
     "lng": -71.11236,
-    "image_url": "https://public.carsprogram.org/cameras/MA/407977-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/407977-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -5266,7 +5266,7 @@
     "jurisdiction": "",
     "lat": 42.34098,
     "lng": -71.06282,
-    "image_url": "https://public.carsprogram.org/cameras/MA/406446-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/406446-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -5436,7 +5436,7 @@
     "jurisdiction": "WB",
     "lat": 42.34859,
     "lng": -71.05944,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1231-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1231-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -5516,7 +5516,7 @@
     "jurisdiction": "SB",
     "lat": 42.3439,
     "lng": -71.06128,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1302-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1302-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -6356,7 +6356,7 @@
     "jurisdiction": "NB",
     "lat": 42.33864,
     "lng": -71.0641,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1413-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1413-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -6406,7 +6406,7 @@
     "jurisdiction": "",
     "lat": 42.34003,
     "lng": -71.06334,
-    "image_url": "https://public.carsprogram.org/cameras/MA/432480-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/432480-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -6426,7 +6426,7 @@
     "jurisdiction": "WB",
     "lat": 41.7989,
     "lng": -69.9829,
-    "image_url": "https://public.carsprogram.org/cameras/MA/435467-fullJpeg.jpg",
+    "image_url": "https://public.carsprogram.org/cameras/MA/ma-unavailable.png",
     "video_url": ""
   },
   {
@@ -7246,7 +7246,7 @@
     "jurisdiction": "NB",
     "lat": 42.20064,
     "lng": -70.97409,
-    "image_url": "https://public.carsprogram.org/cameras/MA/435460-fullJpeg.jpg",
+    "image_url": "https://public.carsprogram.org/cameras/MA/ma-unavailable.png",
     "video_url": ""
   },
   {
@@ -7576,7 +7576,7 @@
     "jurisdiction": "NB",
     "lat": 42.38059,
     "lng": -71.07661,
-    "image_url": "https://public.carsprogram.org/cameras/MA/430708-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/430708-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -7686,7 +7686,7 @@
     "jurisdiction": "SB",
     "lat": 42.50197,
     "lng": -71.2436,
-    "image_url": "https://public.carsprogram.org/cameras/MA/432497-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/432497-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -7836,7 +7836,7 @@
     "jurisdiction": "SB",
     "lat": 42.60511,
     "lng": -71.32456,
-    "image_url": "https://public.carsprogram.org/cameras/MA/407725-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/407725-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -7876,7 +7876,7 @@
     "jurisdiction": "",
     "lat": 42.61364,
     "lng": -71.32861,
-    "image_url": "https://public.carsprogram.org/cameras/MA/406606-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/406606-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -7956,7 +7956,7 @@
     "jurisdiction": "",
     "lat": 42.34765,
     "lng": -71.04804,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1340-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1340-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -8056,7 +8056,7 @@
     "jurisdiction": "SB",
     "lat": 41.75241,
     "lng": -70.59264,
-    "image_url": "https://public.carsprogram.org/cameras/MA/406498-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/406498-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -8106,7 +8106,7 @@
     "jurisdiction": "NB",
     "lat": 42.34454,
     "lng": -71.06064,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1620-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1620-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -8176,7 +8176,7 @@
     "jurisdiction": "WB",
     "lat": 42.3469,
     "lng": -71.05872,
-    "image_url": "https://public.carsprogram.org/cameras/MA/1426-fullJpeg.jpg?1795963740000",
+    "image_url": "https://public.carsprogram.org/cameras/MA/1426-fullJpeg.jpg?1796569020000",
     "video_url": ""
   },
   {
@@ -8237,6 +8237,316 @@
     "lat": 42.3885,
     "lng": -71.07993,
     "image_url": "https://public.carsprogram.org/cameras/MA/406443-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13894",
+    "name": "I-495: I-495-SB-MM83.3-Westford-Ex 83 Boston Rd",
+    "route": "I-495",
+    "jurisdiction": "SB",
+    "lat": 42.56882,
+    "lng": -71.426,
+    "image_url": "https://public.carsprogram.org/cameras/MA/432509-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13895",
+    "name": "I-95: I-95-NB-MM16.6-Sharon-Ex 17, S. Main St",
+    "route": "I-95",
+    "jurisdiction": "NB",
+    "lat": 42.09273,
+    "lng": -71.22402,
+    "image_url": "https://public.carsprogram.org/cameras/MA/435512-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13896",
+    "name": "I-91: I-91-SB-MM12.4-Holyoke-Ex 12 Lower Westfield Rd",
+    "route": "I-91",
+    "jurisdiction": "SB",
+    "lat": 42.17424,
+    "lng": -72.64369,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1478-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13899",
+    "name": "US 3: Rt3-SB-MM85.4-Chelmsford-0.3 mi before Ex 84 Rt 4",
+    "route": "US 3",
+    "jurisdiction": "SB",
+    "lat": 42.62476,
+    "lng": -71.37595,
+    "image_url": "https://public.carsprogram.org/cameras/MA/406608-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13900",
+    "name": "RT-138: I-495-SB-MM21.6-Raynham-Ex 22 Rt 138",
+    "route": "RT-138",
+    "jurisdiction": "SB",
+    "lat": 41.95876,
+    "lng": -71.06901,
+    "image_url": "https://public.carsprogram.org/cameras/MA/406429-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13901",
+    "name": "I-91: I-91-ME-MM50.4-Bernardston-Ex 50 Rt 10",
+    "route": "I-91",
+    "jurisdiction": "",
+    "lat": 42.67113,
+    "lng": -72.54285,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1677-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13902",
+    "name": "I-93: Ramp KK-WB-Boston-93N x20 to 90W c",
+    "route": "I-93",
+    "jurisdiction": "WB",
+    "lat": 42.3482,
+    "lng": -71.05772,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1239-fullJpeg.jpg?1796569020000",
+    "video_url": ""
+  },
+  {
+    "id": "13903",
+    "name": "I-95: I-95-ME-MM29.3-Dedham-Ex 29 Rt 1",
+    "route": "I-95",
+    "jurisdiction": "",
+    "lat": 42.2292,
+    "lng": -71.18214,
+    "image_url": "https://public.carsprogram.org/cameras/MA/406566-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13904",
+    "name": "RT-117: I-495-NB-MM70.2-Bolton-Ex 70 Rt 117",
+    "route": "RT-117",
+    "jurisdiction": "NB",
+    "lat": 42.43068,
+    "lng": -71.59182,
+    "image_url": "https://public.carsprogram.org/cameras/MA/432514-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13905",
+    "name": "I-90: RampUA/D-Logan-MM0.1-E. Boston-Upper ARR/DEP",
+    "route": "I-90",
+    "jurisdiction": "",
+    "lat": 42.369,
+    "lng": -71.02593,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1472-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13906",
+    "name": "I-90: I-90-EB-MM40.4-Westfield-Ex 41 Rt 10",
+    "route": "I-90",
+    "jurisdiction": "EB",
+    "lat": 42.14505,
+    "lng": -72.73603,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1679-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13907",
+    "name": "I-91: I-91-SB-MM14.2-Holyoke-Ex 14 Rt 202",
+    "route": "I-91",
+    "jurisdiction": "SB",
+    "lat": 42.19982,
+    "lng": -72.63821,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1673-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13909",
+    "name": "US 1: Ramp TC-SB-Charlestown-Tobin to 93S/Storrow b",
+    "route": "US 1",
+    "jurisdiction": "SB",
+    "lat": 42.36975,
+    "lng": -71.06601,
+    "image_url": "https://public.carsprogram.org/cameras/MA/432478-fullJpeg.jpg?1796569020000",
+    "video_url": ""
+  },
+  {
+    "id": "13910",
+    "name": "US 1: Rt1-NB-MM57.1-Saugus-before Lynn Fells Pkwy",
+    "route": "US 1",
+    "jurisdiction": "NB",
+    "lat": 42.48045,
+    "lng": -71.02116,
+    "image_url": "https://public.carsprogram.org/cameras/MA/435431-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13911",
+    "name": "US 3: Rt3-SB-MM76.4-Billerica-Ex 76 Concord Rd",
+    "route": "US 3",
+    "jurisdiction": "SB",
+    "lat": 42.53239,
+    "lng": -71.27629,
+    "image_url": "https://public.carsprogram.org/cameras/MA/ma-unavailable.png",
+    "video_url": ""
+  },
+  {
+    "id": "13912",
+    "name": "I-90: I-90-EB-MM54.9-Ludlow-Ex 54 Rt 21",
+    "route": "I-90",
+    "jurisdiction": "EB",
+    "lat": 42.1682,
+    "lng": -72.46959,
+    "image_url": "https://public.carsprogram.org/cameras/MA/407965-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13913",
+    "name": "I-95: I-95-SB-MM58.6-Wakefield-@ Ex 58 Rt 129 rotary",
+    "route": "I-95",
+    "jurisdiction": "SB",
+    "lat": 42.52541,
+    "lng": -71.07965,
+    "image_url": "https://public.carsprogram.org/cameras/MA/435535-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13914",
+    "name": "I-93: Ramp SN-NB-Charlestown-Storrow to 93N E",
+    "route": "I-93",
+    "jurisdiction": "NB",
+    "lat": 42.38082,
+    "lng": -71.07664,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1113-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13915",
+    "name": "I-90: I-90-EB-Weston-before Exit 15",
+    "route": "I-90",
+    "jurisdiction": "EB",
+    "lat": 42.3388,
+    "lng": -71.27688,
+    "image_url": "https://public.carsprogram.org/cameras/MA/407729-fullJpeg.jpg?1796569020000",
+    "video_url": ""
+  },
+  {
+    "id": "13916",
+    "name": "I-93: RoadFRNB-NB-MM0.3-Boston-FRNB-051",
+    "route": "I-93",
+    "jurisdiction": "NB",
+    "lat": 42.33503,
+    "lng": -71.06492,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1498-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13917",
+    "name": "RT-4: Rt3-SB-MM84.8-Chelmsford-Ex 84 Rt 4",
+    "route": "RT-4",
+    "jurisdiction": "SB",
+    "lat": 42.62202,
+    "lng": -71.36541,
+    "image_url": "https://public.carsprogram.org/cameras/MA/407719-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13918",
+    "name": "I-95: I-95-SB-MM72.0-Boxford-Near Ex 72",
+    "route": "I-95",
+    "jurisdiction": "SB",
+    "lat": 42.62148,
+    "lng": -70.97851,
+    "image_url": "https://public.carsprogram.org/cameras/MA/435541-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13919",
+    "name": "RT-24: Rt24-SB-MM9.7-Freetown-Ex 10 Innovation Way",
+    "route": "RT-24",
+    "jurisdiction": "SB",
+    "lat": 41.76697,
+    "lng": -71.09719,
+    "image_url": "https://public.carsprogram.org/cameras/MA/435473-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13920",
+    "name": "I-495: I-495-NB-MM90.2-Chelmsford-@ Carlisle St",
+    "route": "I-495",
+    "jurisdiction": "NB",
+    "lat": 42.61818,
+    "lng": -71.28906,
+    "image_url": "https://public.carsprogram.org/cameras/MA/432504-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13921",
+    "name": "I-290: 290-MM017.8EB-Worcester-Ex 18 Rt 122 Grafton St.",
+    "route": "I-290",
+    "jurisdiction": "",
+    "lat": 42.25784,
+    "lng": -71.79365,
+    "image_url": "https://public.carsprogram.org/cameras/MA/435562-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13922",
+    "name": "I-93: RoadFRNB-NB-MM0.9-Boston-FRNB-650",
+    "route": "I-93",
+    "jurisdiction": "NB",
+    "lat": 42.34356,
+    "lng": -71.06132,
+    "image_url": "https://public.carsprogram.org/cameras/MA/1316-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13923",
+    "name": "US 3: Rt3-NB-MM80.7-Chelmsford-Ex 79 Rt 129",
+    "route": "US 3",
+    "jurisdiction": "NB",
+    "lat": 42.58851,
+    "lng": -71.31246,
+    "image_url": "https://public.carsprogram.org/cameras/MA/406605-fullJpeg.jpg?1796569020000",
+    "video_url": ""
+  },
+  {
+    "id": "13924",
+    "name": "I-93: I-93-NB-MM32.7-Wilmington-After Ex 33 Concord St.",
+    "route": "I-93",
+    "jurisdiction": "NB",
+    "lat": 42.55978,
+    "lng": -71.14132,
+    "image_url": "https://public.carsprogram.org/cameras/MA/435506-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13925",
+    "name": "US 1: Rt1-NB-Peabody-@ Jughandle",
+    "route": "US 1",
+    "jurisdiction": "NB",
+    "lat": 42.52941,
+    "lng": -70.99289,
+    "image_url": "https://public.carsprogram.org/cameras/MA/406571-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13926",
+    "name": "US 3: Rt3-NB-MM77.2-Billerica-Ex 76 Concord Rd",
+    "route": "US 3",
+    "jurisdiction": "NB",
+    "lat": 42.54301,
+    "lng": -71.28349,
+    "image_url": "https://public.carsprogram.org/cameras/MA/407715-fullJpeg.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "13927",
+    "name": "RT-38: I-495-ME-MM91.2-Lowell-Ex 91 Woburn St",
+    "route": "RT-38",
+    "jurisdiction": "",
+    "lat": 42.62792,
+    "lng": -71.27242,
+    "image_url": "https://public.carsprogram.org/cameras/MA/432503-fullJpeg.jpg",
     "video_url": ""
   }
 ]

@@ -9608,5 +9608,35 @@
     "lng": -83.75648,
     "image_url": "https://micamerasimages.net/thumbs/stoc_cam_084.flv.jpg",
     "video_url": ""
+  },
+  {
+    "id": "2798",
+    "name": "I-69 @ 9 Mile Rd",
+    "route": "I-69",
+    "jurisdiction": "SB",
+    "lat": 42.467365,
+    "lng": -83.75651,
+    "image_url": "https://micamerasimages.net/thumbs/internet_cam_113.flv.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "4387",
+    "name": "US-127 @ US223",
+    "route": "US-127",
+    "jurisdiction": "NB",
+    "lat": 42.037495,
+    "lng": -84.349591,
+    "image_url": "https://micamerasimages.net/thumbs/internet_cam_231.flv.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "2810",
+    "name": "US-23 @ Silver Lake Rd",
+    "route": "US-23",
+    "jurisdiction": "SB",
+    "lat": 42.467365,
+    "lng": -83.75651,
+    "image_url": "https://micamerasimages.net/thumbs/internet_cam_114.flv.jpg",
+    "video_url": ""
   }
 ]

@@ -1290,36 +1290,6 @@
     "video_url": ""
   },
   {
-    "id": "157",
-    "name": "Airport Way / Noble Street",
-    "route": "",
-    "jurisdiction": "",
-    "lat": 64.836037496494,
-    "lng": -147.715216170864,
-    "image_url": "https://511.alaska.gov/map/Cctv/520",
-    "video_url": ""
-  },
-  {
-    "id": "158",
-    "name": "Airport Way / Barnette Street",
-    "route": "",
-    "jurisdiction": "",
-    "lat": 64.837007995153,
-    "lng": -147.726187998301,
-    "image_url": "https://511.alaska.gov/map/Cctv/524",
-    "video_url": ""
-  },
-  {
-    "id": "159",
-    "name": "Airport Way / Cowles Street",
-    "route": "",
-    "jurisdiction": "",
-    "lat": 64.837090012076,
-    "lng": -147.739192018164,
-    "image_url": "https://511.alaska.gov/map/Cctv/529",
-    "video_url": ""
-  },
-  {
     "id": "160",
     "name": "Airport Way / Lathrop Street",
     "route": "",

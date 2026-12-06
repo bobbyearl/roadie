@@ -1834,8 +1834,8 @@
     "name": "Salt Creek",
     "route": "I-5",
     "jurisdiction": "Shasta",
-    "lat": 40.85498,
-    "lng": -122.342479,
+    "lat": 40.85497,
+    "lng": -122.342506,
     "image_url": "https://cwwp2.dot.ca.gov/data/d2/cctv/image/saltcreek/saltcreek.jpg",
     "video_url": ""
   },
@@ -8934,8 +8934,8 @@
     "name": "TV136 -- SR-37 : SR-121",
     "route": "SR-37",
     "jurisdiction": "Sonoma",
-    "lat": 38.1469,
-    "lng": -122.45495,
+    "lat": 38.15175,
+    "lng": -122.44812,
     "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tv136sr37sr121/tv136sr37sr121.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D4/W37_JEO_JCT_121.stream/playlist.m3u8"
   },
@@ -21251,12 +21251,12 @@
   },
   {
     "id": "d7_1216",
-    "name": "I-5 : (47) Alameda St",
+    "name": "I-5 : (47) Lankershim St",
     "route": "I-5",
     "jurisdiction": "Alameda",
     "lat": 34.2260824,
     "lng": -118.387767,
-    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i547alamedast/i547alamedast.jpg",
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i547lankershimst/i547lankershimst.jpg",
     "video_url": ""
   },
   {
@@ -24174,8 +24174,8 @@
     "name": "I-15 : (315) 0.7 Mi N/O Clinton Keith",
     "route": "I-15",
     "jurisdiction": "Riverside",
-    "lat": 33.60373,
-    "lng": -117.25171,
+    "lat": 33.59433,
+    "lng": -117.243881,
     "image_url": "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i1531507minoclintonkeith/i1531507minoclintonkeith.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D8/LB-8_15_315.stream/playlist.m3u8"
   },
@@ -24184,8 +24184,8 @@
     "name": "I-15 : (316) North Clinton Keith",
     "route": "I-15",
     "jurisdiction": "Riverside",
-    "lat": 33.59416,
-    "lng": -117.24394,
+    "lat": 33.597386,
+    "lng": -117.246084,
     "image_url": "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i15316northclintonkeith/i15316northclintonkeith.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D8/LB-8_15_316.stream/playlist.m3u8"
   },
@@ -24194,8 +24194,8 @@
     "name": "I-15 : (317) 0.7 miles North of Clinton Keith",
     "route": "I-15",
     "jurisdiction": "Riverside",
-    "lat": 33.59745,
-    "lng": -117.24596,
+    "lat": 33.603672,
+    "lng": -117.251831,
     "image_url": "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i1531707milesnorthofclintonkeith/i1531707milesnorthofclintonkeith.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D8/LB-8_15_317.stream/playlist.m3u8"
   },
@@ -25441,12 +25441,12 @@
   },
   {
     "id": "d8_1298",
-    "name": "I-15 : (298) 0.5 mi S/O Rainbow Valley Truck Inspection Station",
+    "name": "I-15 : (298) 0.5 mi N/O Rainbow Valley Truck Inspection Station",
     "route": "I-15",
     "jurisdiction": "Riverside",
     "lat": 33.43988,
     "lng": -117.13904,
-    "image_url": "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i1529805misorainbowvalleytruckinspectionstation/i1529805misorainbowvalleytruckinspectionstation.jpg",
+    "image_url": "https://cwwp2.dot.ca.gov/data/d8/cctv/image/i1529805minorainbowvalleytruckinspectionstation/i1529805minorainbowvalleytruckinspectionstation.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D8/LB-8_15_298.stream/playlist.m3u8"
   },
   {
@@ -36237,6 +36237,96 @@
     "lat": 37.56052,
     "lng": -122.04072,
     "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tv956sr84atjwojct880/tv956sr84atjwojct880.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d4_812",
+    "name": "TVD22 -- I-80 : AT LOWER DECK BRYANT ST OR",
+    "route": "I-80",
+    "jurisdiction": "San Francisco",
+    "lat": 37.78428,
+    "lng": -122.39346,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd22i80atlowerdeckbryantstor/tvd22i80atlowerdeckbryantstor.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d4_813",
+    "name": "TVD05 -- I-80 : AT UPPER DECK ON PIER W3X",
+    "route": "I-80",
+    "jurisdiction": "San Francisco",
+    "lat": 37.79537,
+    "lng": -122.3806,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd05i80atupperdeckonpierw3x/tvd05i80atupperdeckonpierw3x.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d4_814",
+    "name": "TVD06 -- I-80 : AT PIER W5X UPPER DECK",
+    "route": "I-80",
+    "jurisdiction": "San Francisco",
+    "lat": 37.8006,
+    "lng": -122.37498,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd06i80atpierw5xupperdeck/tvd06i80atpierw5xupperdeck.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1251",
+    "name": "SR-1 : (966) Anaheim Street / Santa Fe Ave",
+    "route": "SR-1",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.782936,
+    "lng": -118.215354,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr1966anaheimstreetsantafeave/sr1966anaheimstreetsantafeave.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1252",
+    "name": "SR-47 : (961) Pier S Ave",
+    "route": "SR-47",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.758343,
+    "lng": -118.24054,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr47961piersave/sr47961piersave.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1253",
+    "name": "SR-1 : (962) Pacific Coast Hwy",
+    "route": "I-5",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.790084,
+    "lng": -118.225405,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr1962pacificcoasthwy/sr1962pacificcoasthwy.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1254",
+    "name": "I-110 : (963) Route 47 / Gaffey St",
+    "route": "I-110",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.746615,
+    "lng": -118.29215,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i110963route47gaffeyst/i110963route47gaffeyst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1255",
+    "name": "I-110 : (964) Sepulveda Blvd",
+    "route": "I-110",
+    "jurisdiction": "Alameda",
+    "lat": 33.809626,
+    "lng": -118.288478,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i110964sepulvedablvd/i110964sepulvedablvd.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1256",
+    "name": "SR-47 : (965) Navy Way / Seaside Ave",
+    "route": "SR-47",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.753955,
+    "lng": -118.252319,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr47965navywayseasideave/sr47965navywayseasideave.jpg",
     "video_url": ""
   }
 ]

@@ -2771,13 +2771,13 @@
   },
   {
     "id": "7567",
-    "name": "",
+    "name": "Camera 7567",
     "route": "",
     "jurisdiction": "",
     "lat": 36.18152,
     "lng": -115.34085,
     "image_url": "https://www.nvroads.com/map/Cctv/7567",
-    "video_url": "https://d1wse1.its.nv.gov:443/vegasxcd01/b04f6fcc-a179-4aaa-9476-2daddd3044bb_lvflirxcd01_public.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "7568",
@@ -2801,13 +2801,13 @@
   },
   {
     "id": "7570",
-    "name": "",
+    "name": "Camera 7570",
     "route": "",
     "jurisdiction": "",
     "lat": 36.06995,
     "lng": -115.14648,
     "image_url": "https://www.nvroads.com/map/Cctv/7570",
-    "video_url": "https://d1wse1.its.nv.gov:443/vegasxcd01/794df6dd-d2b9-4a18-af37-61d1ce716e66_lvflirxcd01_public.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "7571",
@@ -2891,13 +2891,13 @@
   },
   {
     "id": "7579",
-    "name": "",
+    "name": "Camera 7579",
     "route": "",
     "jurisdiction": "",
     "lat": 36.14389,
     "lng": -115.26117,
     "image_url": "https://www.nvroads.com/map/Cctv/7579",
-    "video_url": "https://d1wse1.its.nv.gov:443/vegasxcd01/f454825c-5fa2-4af3-830f-8fc06e38dfb9_lvflirxcd01_public.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "7580",
@@ -2941,13 +2941,13 @@
   },
   {
     "id": "7584",
-    "name": "",
+    "name": "Camera 7584",
     "route": "",
     "jurisdiction": "",
     "lat": 36.14425,
     "lng": -115.19099,
     "image_url": "https://www.nvroads.com/map/Cctv/7584",
-    "video_url": "https://d1wse1.its.nv.gov:443/vegasxcd01/34b1f3b0-06fd-4ae1-847d-fe6e85e0fade_lvflirxcd01_public.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "7585",
@@ -2991,13 +2991,13 @@
   },
   {
     "id": "7589",
-    "name": "Camera 7589",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 36.15144,
     "lng": -115.0918,
     "image_url": "https://www.nvroads.com/map/Cctv/7589",
-    "video_url": ""
+    "video_url": "https://d1wse5.its.nv.gov:443/vegasxcd05/67bffb42-7a46-4651-a75b-66e210a000b0_lvflirxcd07_public.stream/playlist.m3u8"
   },
   {
     "id": "7590",
@@ -3021,13 +3021,13 @@
   },
   {
     "id": "7592",
-    "name": "Camera 7592",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 36.1127,
     "lng": -115.08219,
     "image_url": "https://www.nvroads.com/map/Cctv/7592",
-    "video_url": ""
+    "video_url": "https://d1wse5.its.nv.gov:443/vegasxcd05/1ce8147c-34fb-4861-b000-5ff1be771914_lvflirxcd07_public.stream/playlist.m3u8"
   },
   {
     "id": "7593",
@@ -3041,13 +3041,13 @@
   },
   {
     "id": "7594",
-    "name": "Camera 7594",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 36.08943,
     "lng": -115.06921,
     "image_url": "https://www.nvroads.com/map/Cctv/7594",
-    "video_url": ""
+    "video_url": "https://d1wse5.its.nv.gov:443/vegasxcd05/ad6c1edd-449d-489c-941a-ef0f3d4a011a_lvflirxcd07_public.stream/playlist.m3u8"
   },
   {
     "id": "7595",
@@ -3061,13 +3061,13 @@
   },
   {
     "id": "7596",
-    "name": "Camera 7596",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 36.08056,
     "lng": -115.0439,
     "image_url": "https://www.nvroads.com/map/Cctv/7596",
-    "video_url": ""
+    "video_url": "https://d1wse5.its.nv.gov:443/vegasxcd05/4a8c3609-7711-4fea-bdc9-ad9a941aa358_lvflirxcd07_public.stream/playlist.m3u8"
   },
   {
     "id": "7597",
@@ -5627,6 +5627,16 @@
     "lat": 38.9204,
     "lng": -119.7223,
     "image_url": "https://www.nvroads.com/map/Cctv/7852",
+    "video_url": ""
+  },
+  {
+    "id": "7853",
+    "name": "Camera 7853",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 39.104,
+    "lng": -119.8966,
+    "image_url": "https://www.nvroads.com/map/Cctv/7853",
     "video_url": ""
   },
   {
