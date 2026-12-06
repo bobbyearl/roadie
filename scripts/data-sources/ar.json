@@ -5618,5 +5618,35 @@
     "lng": -92.82048,
     "image_url": "https://layers.idrivearkansas.com/cameras/883.jpg",
     "video_url": ""
+  },
+  {
+    "id": "884",
+    "name": "I-630 at S. State St",
+    "route": "630",
+    "jurisdiction": "Interstate",
+    "lat": 34.740531,
+    "lng": -92.280225,
+    "image_url": "https://layers.idrivearkansas.com/cameras/884.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "885",
+    "name": "I-40 at I-57 On-Ramp",
+    "route": "40",
+    "jurisdiction": "Interstate",
+    "lat": 34.777761,
+    "lng": -92.22601,
+    "image_url": "https://layers.idrivearkansas.com/cameras/885.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "886",
+    "name": "I-40 at Des Lauriers Overpass",
+    "route": "40",
+    "jurisdiction": "Interstate",
+    "lat": 34.80382,
+    "lng": -91.949879,
+    "image_url": "https://layers.idrivearkansas.com/cameras/886.jpg",
+    "video_url": ""
   }
 ]
