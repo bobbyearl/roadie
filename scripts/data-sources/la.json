@@ -2891,13 +2891,13 @@
   },
   {
     "id": "376",
-    "name": "",
+    "name": "Camera 376",
     "route": "",
     "jurisdiction": "",
     "lat": 30.487306,
     "lng": -90.95599,
-    "image_url": "https://511la.org/map/Cctv/515",
-    "video_url": "https://itsstreamingbr.dotd.la.gov/public/br-cam-158.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/376",
+    "video_url": ""
   },
   {
     "id": "377",
@@ -2921,13 +2921,13 @@
   },
   {
     "id": "382",
-    "name": "",
+    "name": "Camera 382",
     "route": "",
     "jurisdiction": "",
     "lat": 30.236103,
     "lng": -92.601707,
-    "image_url": "https://511la.org/map/Cctv/522",
-    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/laf-cam-068.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/382",
+    "video_url": ""
   },
   {
     "id": "383",
@@ -2941,13 +2941,13 @@
   },
   {
     "id": "384",
-    "name": "",
+    "name": "Camera 384",
     "route": "",
     "jurisdiction": "",
     "lat": 30.23348,
     "lng": -92.463776,
-    "image_url": "https://511la.org/map/Cctv/525",
-    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/laf-cam-076.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/384",
+    "video_url": ""
   },
   {
     "id": "385",
@@ -2991,33 +2991,33 @@
   },
   {
     "id": "389",
-    "name": "",
+    "name": "Camera 389",
     "route": "",
     "jurisdiction": "",
     "lat": 30.24688,
     "lng": -92.107094,
-    "image_url": "https://511la.org/map/Cctv/535",
-    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/laf-cam-097.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/389",
+    "video_url": ""
   },
   {
     "id": "390",
-    "name": "Camera 390",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.246246,
     "lng": -92.929688,
-    "image_url": "https://511la.org/map/Cctv/390",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/537",
+    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/lkc-cam-481.streams/playlist.m3u8"
   },
   {
     "id": "391",
-    "name": "",
+    "name": "Camera 391",
     "route": "",
     "jurisdiction": "",
     "lat": 30.247118,
     "lng": -92.822067,
-    "image_url": "https://511la.org/map/Cctv/539",
-    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/lkc-cam-541.streams/playlist.m3u8"
+    "image_url": "https://511la.org/map/Cctv/391",
+    "video_url": ""
   },
   {
     "id": "392",
@@ -3031,13 +3031,13 @@
   },
   {
     "id": "393",
-    "name": "Camera 393",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.246231,
     "lng": -92.66317,
-    "image_url": "https://511la.org/map/Cctv/393",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/543",
+    "video_url": "https://itsstreamingbr2.dotd.la.gov/public/lkc-cam-641.streams/playlist.m3u8"
   },
   {
     "id": "394",
@@ -3091,13 +3091,13 @@
   },
   {
     "id": "399",
-    "name": "Camera 399",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.45895,
     "lng": -91.166122,
-    "image_url": "https://511la.org/map/Cctv/399",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/554",
+    "video_url": "https://itsstreamingbr.dotd.la.gov/public/br-cam-828.streams/playlist.m3u8"
   },
   {
     "id": "400",
@@ -3111,23 +3111,23 @@
   },
   {
     "id": "401",
-    "name": "Camera 401",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.4438,
     "lng": -91.178719,
-    "image_url": "https://511la.org/map/Cctv/401",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/556",
+    "video_url": "https://itsstreamingbr.dotd.la.gov/public/br-cam-812.streams/playlist.m3u8"
   },
   {
     "id": "402",
-    "name": "Camera 402",
+    "name": "",
     "route": "",
     "jurisdiction": "",
     "lat": 30.536354,
     "lng": -91.177818,
-    "image_url": "https://511la.org/map/Cctv/402",
-    "video_url": ""
+    "image_url": "https://511la.org/map/Cctv/557",
+    "video_url": "https://itsstreamingbr.dotd.la.gov/public/br-cam-881.streams/playlist.m3u8"
   },
   {
     "id": "403",

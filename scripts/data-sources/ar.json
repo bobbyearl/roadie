@@ -5648,5 +5648,65 @@
     "lng": -91.949879,
     "image_url": "https://layers.idrivearkansas.com/cameras/886.jpg",
     "video_url": ""
+  },
+  {
+    "id": "888",
+    "name": "I-42 at Liberty Ave",
+    "route": "42",
+    "jurisdiction": "Interstate",
+    "lat": 36.184639,
+    "lng": -94.288194,
+    "image_url": "https://layers.idrivearkansas.com/cameras/888.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "889",
+    "name": "I-42 at Javello Rd",
+    "route": "42",
+    "jurisdiction": "Interstate",
+    "lat": 36.191222,
+    "lng": -94.266861,
+    "image_url": "https://layers.idrivearkansas.com/cameras/889.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "890",
+    "name": "I-42 at Brush Creek Rd",
+    "route": "42",
+    "jurisdiction": "Interstate",
+    "lat": 36.208694,
+    "lng": -94.251833,
+    "image_url": "https://layers.idrivearkansas.com/cameras/890.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "891",
+    "name": "I-42 at Hwy 642",
+    "route": "42",
+    "jurisdiction": "Interstate",
+    "lat": 36.223056,
+    "lng": -94.249639,
+    "image_url": "https://layers.idrivearkansas.com/cameras/891.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "892",
+    "name": "I-42 at AR Hwy 112",
+    "route": "42",
+    "jurisdiction": "Interstate",
+    "lat": 36.227411,
+    "lng": -94.230583,
+    "image_url": "https://layers.idrivearkansas.com/cameras/892.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "887",
+    "name": "US 412 at I-42",
+    "route": "412",
+    "jurisdiction": "U.S. Highway",
+    "lat": 36.177333,
+    "lng": -94.292139,
+    "image_url": "https://layers.idrivearkansas.com/cameras/887.jpg",
+    "video_url": ""
   }
 ]
