@@ -21251,12 +21251,12 @@
   },
   {
     "id": "d7_1216",
-    "name": "I-5 : (47) Lankershim St",
+    "name": "I-5 : (47) Lankershim Blvd",
     "route": "I-5",
     "jurisdiction": "Alameda",
     "lat": 34.2260824,
     "lng": -118.387767,
-    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i547lankershimst/i547lankershimst.jpg",
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i547lankershimblvd/i547lankershimblvd.jpg",
     "video_url": ""
   },
   {
@@ -27167,7 +27167,7 @@
     "lat": 38.1282,
     "lng": -121.58556,
     "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/48ebsr12brannanislandrdrwis/48ebsr12brannanislandrdrwis.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D10/SJ_EB12_BrannanIslandRdRwis.stream/playlist.m3u8"
   },
   {
     "id": "d10_49",
@@ -27177,7 +27177,7 @@
     "lat": 38.15455,
     "lng": -121.67549,
     "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/49ebsr12jctsr160rwis/49ebsr12jctsr160rwis.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D10/SAC_EB12_JctRte160Rwis.stream/playlist.m3u8"
   },
   {
     "id": "d10_50",
@@ -28101,12 +28101,12 @@
   },
   {
     "id": "d10_157",
-    "name": "162 - WB Dakota Ave",
+    "name": "162 - WB SR 132 Dakota Ave",
     "route": "SR-132",
     "jurisdiction": "Stanislaus",
     "lat": 37.64559,
     "lng": -121.05546,
-    "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/162wbdakotaave/162wbdakotaave.jpg",
+    "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/162wbsr132dakotaave/162wbsr132dakotaave.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D10/STA_WB132_Dakota.stream/playlist.m3u8"
   },
   {
@@ -33787,7 +33787,7 @@
     "lat": 33.57985,
     "lng": -117.72128,
     "image_url": "https://cwwp2.dot.ca.gov/data/d12/cctv/image/sr73330alisocreekroad/sr73330alisocreekroad.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D12/SB73AlisoCrk.stream/playlist.m3u8"
   },
   {
     "id": "d12_331",
@@ -33857,7 +33857,7 @@
     "lat": 33.5967,
     "lng": -117.76682,
     "image_url": "https://cwwp2.dot.ca.gov/data/d12/cctv/image/sr73337northoflagunacanyonroadundercrossb/sr73337northoflagunacanyonroadundercrossb.jpg",
-    "video_url": "https://wzmedia.dot.ca.gov/D12/SB73NOLagunaCyn1.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "d12_338",
@@ -33877,7 +33877,7 @@
     "lat": 33.601875,
     "lng": -117.784155,
     "image_url": "https://cwwp2.dot.ca.gov/data/d12/cctv/image/sr73339southoftollplazanorthofwildlife/sr73339southoftollplazanorthofwildlife.jpg",
-    "video_url": "https://wzmedia.dot.ca.gov/D12/SB73NOWildlife.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "d12_340",
@@ -33897,7 +33897,7 @@
     "lat": 33.61224,
     "lng": -117.81704,
     "image_url": "https://cwwp2.dot.ca.gov/data/d12/cctv/image/sr73343northofnewportcoastdrive/sr73343northofnewportcoastdrive.jpg",
-    "video_url": "https://wzmedia.dot.ca.gov/D12/SB73NONewportCoastDr.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "d12_344",
@@ -33907,7 +33907,7 @@
     "lat": 33.61839,
     "lng": -117.82074,
     "image_url": "https://cwwp2.dot.ca.gov/data/d12/cctv/image/sr73344southofnewportcoastdrivea/sr73344southofnewportcoastdrivea.jpg",
-    "video_url": "https://wzmedia.dot.ca.gov/D12/SB73SONEWPORTCOAST.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "d12_345",
@@ -34627,7 +34627,7 @@
     "lat": 33.607386,
     "lng": -117.802277,
     "image_url": "https://cwwp2.dot.ca.gov/data/d12/cctv/image/sr73341northoftollplazaabommercanyon/sr73341northoftollplazaabommercanyon.jpg",
-    "video_url": "https://wzmedia.dot.ca.gov/D12/SB73BommerCyn.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "d12_417",
@@ -34637,7 +34637,7 @@
     "lat": 33.609237,
     "lng": -117.809635,
     "image_url": "https://cwwp2.dot.ca.gov/data/d12/cctv/image/sr73342nobommerb/sr73342nobommerb.jpg",
-    "video_url": "https://wzmedia.dot.ca.gov/D12/SB73NOBommerCyn.stream/playlist.m3u8"
+    "video_url": ""
   },
   {
     "id": "d12_418",
@@ -36247,7 +36247,7 @@
     "lat": 37.78428,
     "lng": -122.39346,
     "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd22i80atlowerdeckbryantstor/tvd22i80atlowerdeckbryantstor.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D4/E80_at_Lower_Deck_Bryant_St_OR.stream/playlist.m3u8"
   },
   {
     "id": "d4_813",
@@ -36277,7 +36277,7 @@
     "lat": 33.782936,
     "lng": -118.215354,
     "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr1966anaheimstreetsantafeave/sr1966anaheimstreetsantafeave.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D7/CCTV-966.stream/playlist.m3u8"
   },
   {
     "id": "d7_1252",
@@ -36287,7 +36287,7 @@
     "lat": 33.758343,
     "lng": -118.24054,
     "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr47961piersave/sr47961piersave.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D7/CCTV-961.stream/playlist.m3u8"
   },
   {
     "id": "d7_1253",
@@ -36327,6 +36327,26 @@
     "lat": 33.753955,
     "lng": -118.252319,
     "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr47965navywayseasideave/sr47965navywayseasideave.jpg",
+    "video_url": "https://wzmedia.dot.ca.gov/D7/CCTV-965.stream/playlist.m3u8"
+  },
+  {
+    "id": "d4_815",
+    "name": "TVD07 -- I-80 : AT PIER W6X UPPER DECK",
+    "route": "I-80",
+    "jurisdiction": "San Francisco",
+    "lat": 37.80543,
+    "lng": -122.3698,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd07i80atpierw6xupperdeck/tvd07i80atpierw6xupperdeck.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d4_816",
+    "name": "TVD04 -- I-80 : AT TOWER W2X UPPER DECK",
+    "route": "I-80",
+    "jurisdiction": "San Francisco",
+    "lat": 37.79063,
+    "lng": -122.38573,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd04i80attowerw2xupperdeck/tvd04i80attowerw2xupperdeck.jpg",
     "video_url": ""
   }
 ]

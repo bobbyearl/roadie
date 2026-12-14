@@ -9638,5 +9638,45 @@
     "lng": -83.75651,
     "image_url": "https://micamerasimages.net/thumbs/internet_cam_114.flv.jpg",
     "video_url": ""
+  },
+  {
+    "id": "3973",
+    "name": "M-120 @ BR US31",
+    "route": "M-120",
+    "jurisdiction": "",
+    "lat": 43.25289,
+    "lng": -86.23405,
+    "image_url": "https://micamerasimages.net/thumbs/grand_cam_089.flv.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "3966",
+    "name": "US-31 @ Marquette Ave",
+    "route": "US-31",
+    "jurisdiction": "",
+    "lat": 43.25073,
+    "lng": -86.20451,
+    "image_url": "https://micamerasimages.net/thumbs/grand_cam_082.flv.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "3967",
+    "name": "US-31 @ BR US31",
+    "route": "US-31",
+    "jurisdiction": "SB",
+    "lat": 43.25658,
+    "lng": -86.20686,
+    "image_url": "https://micamerasimages.net/thumbs/grand_cam_083.flv.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "3968",
+    "name": "US-31 @ BR US31 2",
+    "route": "US-31",
+    "jurisdiction": "SB",
+    "lat": 43.25758,
+    "lng": -86.20686,
+    "image_url": "https://micamerasimages.net/thumbs/grand_cam_084.flv.jpg",
+    "video_url": ""
   }
 ]

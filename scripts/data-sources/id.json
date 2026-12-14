@@ -1591,12 +1591,12 @@
   },
   {
     "id": "426",
-    "name": "US-30 Georgetown Summit",
+    "name": "Camera 426",
     "route": "",
     "jurisdiction": "",
     "lat": 42.5303,
     "lng": -111.407,
-    "image_url": "https://511.idaho.gov/map/Cctv/606",
+    "image_url": "https://511.idaho.gov/map/Cctv/426",
     "video_url": ""
   },
   {
@@ -2791,12 +2791,12 @@
   },
   {
     "id": "546",
-    "name": "28th &amp; State",
+    "name": "Camera 546",
     "route": "",
     "jurisdiction": "",
     "lat": 43.632294,
     "lng": -116.22358,
-    "image_url": "https://511.idaho.gov/map/Cctv/743",
+    "image_url": "https://511.idaho.gov/map/Cctv/546",
     "video_url": ""
   },
   {
@@ -2951,12 +2951,12 @@
   },
   {
     "id": "562",
-    "name": "SH-44 State &amp; Horseshoe Bend Rd",
+    "name": "Camera 562",
     "route": "",
     "jurisdiction": "",
     "lat": 43.6826,
     "lng": -116.314,
-    "image_url": "https://511.idaho.gov/map/Cctv/759",
+    "image_url": "https://511.idaho.gov/map/Cctv/562",
     "video_url": ""
   },
   {
@@ -2971,22 +2971,22 @@
   },
   {
     "id": "564",
-    "name": "Camera 564",
+    "name": "Franklin &amp; Linder",
     "route": "",
     "jurisdiction": "",
     "lat": 43.604553,
     "lng": -116.41344,
-    "image_url": "https://511.idaho.gov/map/Cctv/564",
+    "image_url": "https://511.idaho.gov/map/Cctv/761",
     "video_url": ""
   },
   {
     "id": "565",
-    "name": "University &amp; Joyce",
+    "name": "Camera 565",
     "route": "",
     "jurisdiction": "",
     "lat": 43.602757,
     "lng": -116.20448,
-    "image_url": "https://511.idaho.gov/map/Cctv/762",
+    "image_url": "https://511.idaho.gov/map/Cctv/565",
     "video_url": ""
   },
   {
@@ -3021,12 +3021,12 @@
   },
   {
     "id": "569",
-    "name": "Camera 569",
+    "name": "Emerald &amp; Rifleman",
     "route": "",
     "jurisdiction": "",
     "lat": 43.611946,
     "lng": -116.280464,
-    "image_url": "https://511.idaho.gov/map/Cctv/569",
+    "image_url": "https://511.idaho.gov/map/Cctv/766",
     "video_url": ""
   },
   {
@@ -3051,22 +3051,22 @@
   },
   {
     "id": "572",
-    "name": "SH-44 Glenwood &amp; Marigold",
+    "name": "Camera 572",
     "route": "",
     "jurisdiction": "",
     "lat": 43.66352,
     "lng": -116.279465,
-    "image_url": "https://511.idaho.gov/map/Cctv/769",
+    "image_url": "https://511.idaho.gov/map/Cctv/572",
     "video_url": ""
   },
   {
     "id": "573",
-    "name": "Camera 573",
+    "name": "SH-44 Glenwood &amp; Riverside",
     "route": "",
     "jurisdiction": "",
     "lat": 43.65938,
     "lng": -116.279594,
-    "image_url": "https://511.idaho.gov/map/Cctv/573",
+    "image_url": "https://511.idaho.gov/map/Cctv/770",
     "video_url": ""
   },
   {
@@ -3091,22 +3091,22 @@
   },
   {
     "id": "576",
-    "name": "Camera 576",
+    "name": "SH-55 Eagle &amp; Pine Ave",
     "route": "",
     "jurisdiction": "",
     "lat": 43.6123,
     "lng": -116.355,
-    "image_url": "https://511.idaho.gov/map/Cctv/576",
+    "image_url": "https://511.idaho.gov/map/Cctv/773",
     "video_url": ""
   },
   {
     "id": "577",
-    "name": "Camera 577",
+    "name": "Ustick - Locust Grove",
     "route": "",
     "jurisdiction": "",
     "lat": 43.633923,
     "lng": -116.37478,
-    "image_url": "https://511.idaho.gov/map/Cctv/577",
+    "image_url": "https://511.idaho.gov/map/Cctv/774",
     "video_url": ""
   },
   {

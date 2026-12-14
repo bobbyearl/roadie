@@ -2691,12 +2691,12 @@
   },
   {
     "id": "1480",
-    "name": "Camera 1480",
+    "name": "I-95 Mile 244 NB (Medway)",
     "route": "",
     "jurisdiction": "",
     "lat": 45.616124,
     "lng": -68.51049,
-    "image_url": "https://newengland511.org/map/Cctv/1480",
+    "image_url": "https://newengland511.org/map/Cctv/2088",
     "video_url": ""
   },
   {
@@ -2751,12 +2751,12 @@
   },
   {
     "id": "1497",
-    "name": "Camera 1497",
+    "name": "I-95 Mile 197 NB (Old Town)",
     "route": "",
     "jurisdiction": "",
     "lat": 44.96763,
     "lng": -68.70582,
-    "image_url": "https://newengland511.org/map/Cctv/1497",
+    "image_url": "https://newengland511.org/map/Cctv/2105",
     "video_url": ""
   },
   {
@@ -2991,12 +2991,12 @@
   },
   {
     "id": "1553",
-    "name": "Camera 1553",
+    "name": "Rt 1A Mile 42 (Brewer)",
     "route": "",
     "jurisdiction": "",
     "lat": 44.767791,
     "lng": -68.713462,
-    "image_url": "https://newengland511.org/map/Cctv/1553",
+    "image_url": "https://newengland511.org/map/Cctv/2161",
     "video_url": ""
   },
   {
@@ -3011,42 +3011,42 @@
   },
   {
     "id": "1563",
-    "name": "Camera 1563",
+    "name": "Rt 1 Mile 095 (Wiscasset)",
     "route": "",
     "jurisdiction": "",
     "lat": 44.002367,
     "lng": -69.66433,
-    "image_url": "https://newengland511.org/map/Cctv/1563",
+    "image_url": "https://newengland511.org/map/Cctv/2171",
     "video_url": ""
   },
   {
     "id": "1564",
-    "name": "I-295 Mile 05 NB (Portland)",
+    "name": "Camera 1564",
     "route": "",
     "jurisdiction": "",
     "lat": 43.655291,
     "lng": -70.284677,
-    "image_url": "https://newengland511.org/map/Cctv/2172",
+    "image_url": "https://newengland511.org/map/Cctv/1564",
     "video_url": ""
   },
   {
     "id": "1565",
-    "name": "I-295 Mile 03 SB (South Portland)",
+    "name": "Camera 1565",
     "route": "",
     "jurisdiction": "",
     "lat": 43.631305,
     "lng": -70.312418,
-    "image_url": "https://newengland511.org/map/Cctv/2173",
+    "image_url": "https://newengland511.org/map/Cctv/1565",
     "video_url": ""
   },
   {
     "id": "1570",
-    "name": "I-295 Mile 17 SB (Yarmouth PTZ)",
+    "name": "Camera 1570",
     "route": "",
     "jurisdiction": "",
     "lat": 43.8085,
     "lng": -70.1652,
-    "image_url": "https://newengland511.org/map/Cctv/2178",
+    "image_url": "https://newengland511.org/map/Cctv/1570",
     "video_url": ""
   },
   {
@@ -3061,12 +3061,12 @@
   },
   {
     "id": "1578",
-    "name": "Rt9 Clifton (RWIS)",
+    "name": "Camera 1578",
     "route": "",
     "jurisdiction": "",
     "lat": 44.820501,
     "lng": -68.467185,
-    "image_url": "https://newengland511.org/map/Cctv/2186",
+    "image_url": "https://newengland511.org/map/Cctv/1578",
     "video_url": ""
   },
   {
@@ -3370,6 +3370,16 @@
     "video_url": ""
   },
   {
+    "id": "1662",
+    "name": "Camera 1662",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 45.084078,
+    "lng": -70.216903,
+    "image_url": "https://newengland511.org/map/Cctv/1662",
+    "video_url": ""
+  },
+  {
     "id": "1671",
     "name": "Camera 1671",
     "route": "",
@@ -3510,6 +3520,16 @@
     "video_url": ""
   },
   {
+    "id": "1706",
+    "name": "Camera 1706",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 45.4835,
+    "lng": -68.37739,
+    "image_url": "https://newengland511.org/map/Cctv/1706",
+    "video_url": ""
+  },
+  {
     "id": "1707",
     "name": "Camera 1707",
     "route": "",
@@ -3567,6 +3587,16 @@
     "lat": 42.8764,
     "lng": -71.490597,
     "image_url": "https://newengland511.org/map/Cctv/1719",
+    "video_url": ""
+  },
+  {
+    "id": "1722",
+    "name": "Camera 1722",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 46.91515,
+    "lng": -68.515699,
+    "image_url": "https://newengland511.org/map/Cctv/1722",
     "video_url": ""
   },
   {

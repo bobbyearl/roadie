@@ -48344,8 +48344,8 @@
     "name": "Camera 5876",
     "route": "",
     "jurisdiction": "",
-    "lat": 27.0548,
-    "lng": -80.134452,
+    "lat": 26.317277,
+    "lng": 80.202244,
     "image_url": "https://fl511.com/map/Cctv/5876",
     "video_url": ""
   },
@@ -50334,8 +50334,8 @@
     "name": "Camera 6079",
     "route": "",
     "jurisdiction": "",
-    "lat": 25.964297,
-    "lng": -80.246615,
+    "lat": 25.761015,
+    "lng": -80.368763,
     "image_url": "https://fl511.com/map/Cctv/6079",
     "video_url": ""
   },
@@ -50344,8 +50344,8 @@
     "name": "Camera 6080",
     "route": "",
     "jurisdiction": "",
-    "lat": 25.447884,
-    "lng": -80.473705,
+    "lat": 25.941158,
+    "lng": -80.245132,
     "image_url": "https://fl511.com/map/Cctv/6080",
     "video_url": ""
   },
@@ -50354,8 +50354,8 @@
     "name": "Camera 6081",
     "route": "",
     "jurisdiction": "",
-    "lat": 25.446788,
-    "lng": -80.475116,
+    "lat": 25.760732,
+    "lng": -80.481605,
     "image_url": "https://fl511.com/map/Cctv/6081",
     "video_url": ""
   },
@@ -50427,6 +50427,1666 @@
     "lat": 25.789104,
     "lng": -80.32084,
     "image_url": "https://fl511.com/map/Cctv/6088",
+    "video_url": ""
+  },
+  {
+    "id": "6089",
+    "name": "Camera 6089",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.964297,
+    "lng": -80.246615,
+    "image_url": "https://fl511.com/map/Cctv/6089",
+    "video_url": ""
+  },
+  {
+    "id": "6090",
+    "name": "Camera 6090",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.447884,
+    "lng": -80.473705,
+    "image_url": "https://fl511.com/map/Cctv/6090",
+    "video_url": ""
+  },
+  {
+    "id": "6092",
+    "name": "Camera 6092",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.949861,
+    "lng": -82.448889,
+    "image_url": "https://fl511.com/map/Cctv/6092",
+    "video_url": ""
+  },
+  {
+    "id": "6093",
+    "name": "Camera 6093",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.95165,
+    "lng": -82.451107,
+    "image_url": "https://fl511.com/map/Cctv/6093",
+    "video_url": ""
+  },
+  {
+    "id": "6094",
+    "name": "Camera 6094",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.952091,
+    "lng": -82.44908,
+    "image_url": "https://fl511.com/map/Cctv/6094",
+    "video_url": ""
+  },
+  {
+    "id": "6095",
+    "name": "Camera 6095",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.952354,
+    "lng": -82.448048,
+    "image_url": "https://fl511.com/map/Cctv/6095",
+    "video_url": ""
+  },
+  {
+    "id": "6096",
+    "name": "Camera 6096",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.952265,
+    "lng": -82.433463,
+    "image_url": "https://fl511.com/map/Cctv/6096",
+    "video_url": ""
+  },
+  {
+    "id": "6097",
+    "name": "Camera 6097",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.952805,
+    "lng": -82.425393,
+    "image_url": "https://fl511.com/map/Cctv/6097",
+    "video_url": ""
+  },
+  {
+    "id": "6098",
+    "name": "Camera 6098",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.9554,
+    "lng": -82.438629,
+    "image_url": "https://fl511.com/map/Cctv/6098",
+    "video_url": ""
+  },
+  {
+    "id": "6099",
+    "name": "Camera 6099",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.95558,
+    "lng": -82.447266,
+    "image_url": "https://fl511.com/map/Cctv/6099",
+    "video_url": ""
+  },
+  {
+    "id": "6100",
+    "name": "Camera 6100",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.95473,
+    "lng": -82.418304,
+    "image_url": "https://fl511.com/map/Cctv/6100",
+    "video_url": ""
+  },
+  {
+    "id": "6101",
+    "name": "Camera 6101",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.949806,
+    "lng": -82.402488,
+    "image_url": "https://fl511.com/map/Cctv/6101",
+    "video_url": ""
+  },
+  {
+    "id": "6102",
+    "name": "Camera 6102",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.949996,
+    "lng": -82.391337,
+    "image_url": "https://fl511.com/map/Cctv/6102",
+    "video_url": ""
+  },
+  {
+    "id": "6103",
+    "name": "Camera 6103",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.950223,
+    "lng": -82.380372,
+    "image_url": "https://fl511.com/map/Cctv/6103",
+    "video_url": ""
+  },
+  {
+    "id": "6104",
+    "name": "Camera 6104",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.950381,
+    "lng": -82.370394,
+    "image_url": "https://fl511.com/map/Cctv/6104",
+    "video_url": ""
+  },
+  {
+    "id": "6105",
+    "name": "Camera 6105",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.944065,
+    "lng": -82.361611,
+    "image_url": "https://fl511.com/map/Cctv/6105",
+    "video_url": ""
+  },
+  {
+    "id": "6106",
+    "name": "Camera 6106",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.941134,
+    "lng": -82.360111,
+    "image_url": "https://fl511.com/map/Cctv/6106",
+    "video_url": ""
+  },
+  {
+    "id": "6107",
+    "name": "Camera 6107",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.936667,
+    "lng": -82.358725,
+    "image_url": "https://fl511.com/map/Cctv/6107",
+    "video_url": ""
+  },
+  {
+    "id": "6108",
+    "name": "Camera 6108",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.93362,
+    "lng": -82.35684,
+    "image_url": "https://fl511.com/map/Cctv/6108",
+    "video_url": ""
+  },
+  {
+    "id": "6109",
+    "name": "Camera 6109",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.9292,
+    "lng": -82.340197,
+    "image_url": "https://fl511.com/map/Cctv/6109",
+    "video_url": ""
+  },
+  {
+    "id": "6110",
+    "name": "Camera 6110",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.92765,
+    "lng": -82.31867,
+    "image_url": "https://fl511.com/map/Cctv/6110",
+    "video_url": ""
+  },
+  {
+    "id": "6111",
+    "name": "Camera 6111",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.927182,
+    "lng": -82.320681,
+    "image_url": "https://fl511.com/map/Cctv/6111",
+    "video_url": ""
+  },
+  {
+    "id": "6112",
+    "name": "Camera 6112",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.926209,
+    "lng": -82.317448,
+    "image_url": "https://fl511.com/map/Cctv/6112",
+    "video_url": ""
+  },
+  {
+    "id": "6113",
+    "name": "Camera 6113",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.928842,
+    "lng": -82.320154,
+    "image_url": "https://fl511.com/map/Cctv/6113",
+    "video_url": ""
+  },
+  {
+    "id": "6114",
+    "name": "Camera 6114",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.928388,
+    "lng": -82.315568,
+    "image_url": "https://fl511.com/map/Cctv/6114",
+    "video_url": ""
+  },
+  {
+    "id": "6115",
+    "name": "Camera 6115",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.951779,
+    "lng": -82.429887,
+    "image_url": "https://fl511.com/map/Cctv/6115",
+    "video_url": ""
+  },
+  {
+    "id": "6116",
+    "name": "Camera 6116",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 27.927833,
+    "lng": -82.332517,
+    "image_url": "https://fl511.com/map/Cctv/6116",
+    "video_url": ""
+  },
+  {
+    "id": "6117",
+    "name": "Camera 6117",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.782225,
+    "lng": -80.334631,
+    "image_url": "https://fl511.com/map/Cctv/6117",
+    "video_url": ""
+  },
+  {
+    "id": "6118",
+    "name": "Camera 6118",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.807011,
+    "lng": -80.263955,
+    "image_url": "https://fl511.com/map/Cctv/6118",
+    "video_url": ""
+  },
+  {
+    "id": "6119",
+    "name": "Camera 6119",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.809724,
+    "lng": -80.258495,
+    "image_url": "https://fl511.com/map/Cctv/6119",
+    "video_url": ""
+  },
+  {
+    "id": "6120",
+    "name": "Camera 6120",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.812003,
+    "lng": -80.248711,
+    "image_url": "https://fl511.com/map/Cctv/6120",
+    "video_url": ""
+  },
+  {
+    "id": "6121",
+    "name": "Camera 6121",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.812037,
+    "lng": -80.239117,
+    "image_url": "https://fl511.com/map/Cctv/6121",
+    "video_url": ""
+  },
+  {
+    "id": "6122",
+    "name": "Camera 6122",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.812042,
+    "lng": -80.232896,
+    "image_url": "https://fl511.com/map/Cctv/6122",
+    "video_url": ""
+  },
+  {
+    "id": "6123",
+    "name": "Camera 6123",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.812091,
+    "lng": -80.223603,
+    "image_url": "https://fl511.com/map/Cctv/6123",
+    "video_url": ""
+  },
+  {
+    "id": "6124",
+    "name": "Camera 6124",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.882684,
+    "lng": -80.256194,
+    "image_url": "https://fl511.com/map/Cctv/6124",
+    "video_url": ""
+  },
+  {
+    "id": "6125",
+    "name": "Camera 6125",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.896126,
+    "lng": -80.292855,
+    "image_url": "https://fl511.com/map/Cctv/6125",
+    "video_url": ""
+  },
+  {
+    "id": "6126",
+    "name": "Camera 6126",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.888871,
+    "lng": -80.274719,
+    "image_url": "https://fl511.com/map/Cctv/6126",
+    "video_url": ""
+  },
+  {
+    "id": "6127",
+    "name": "Camera 6127",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.899997,
+    "lng": -80.323897,
+    "image_url": "https://fl511.com/map/Cctv/6127",
+    "video_url": ""
+  },
+  {
+    "id": "6128",
+    "name": "Camera 6128",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.898339,
+    "lng": -80.30775,
+    "image_url": "https://fl511.com/map/Cctv/6128",
+    "video_url": ""
+  },
+  {
+    "id": "6129",
+    "name": "Camera 6129",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.896386,
+    "lng": -80.282987,
+    "image_url": "https://fl511.com/map/Cctv/6129",
+    "video_url": ""
+  },
+  {
+    "id": "6130",
+    "name": "Camera 6130",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.884797,
+    "lng": -80.265634,
+    "image_url": "https://fl511.com/map/Cctv/6130",
+    "video_url": ""
+  },
+  {
+    "id": "6131",
+    "name": "Camera 6131",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.812873,
+    "lng": -80.209055,
+    "image_url": "https://fl511.com/map/Cctv/6131",
+    "video_url": ""
+  },
+  {
+    "id": "6132",
+    "name": "Camera 6132",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.77849,
+    "lng": -80.42101,
+    "image_url": "https://fl511.com/map/Cctv/6132",
+    "video_url": ""
+  },
+  {
+    "id": "6133",
+    "name": "Camera 6133",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785232,
+    "lng": -80.406967,
+    "image_url": "https://fl511.com/map/Cctv/6133",
+    "video_url": ""
+  },
+  {
+    "id": "6134",
+    "name": "Camera 6134",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78158,
+    "lng": -80.3937,
+    "image_url": "https://fl511.com/map/Cctv/6134",
+    "video_url": ""
+  },
+  {
+    "id": "6135",
+    "name": "Camera 6135",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78042,
+    "lng": -80.37984,
+    "image_url": "https://fl511.com/map/Cctv/6135",
+    "video_url": ""
+  },
+  {
+    "id": "6136",
+    "name": "Camera 6136",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.7814,
+    "lng": -80.3651,
+    "image_url": "https://fl511.com/map/Cctv/6136",
+    "video_url": ""
+  },
+  {
+    "id": "6137",
+    "name": "Camera 6137",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78292,
+    "lng": -80.34717,
+    "image_url": "https://fl511.com/map/Cctv/6137",
+    "video_url": ""
+  },
+  {
+    "id": "6138",
+    "name": "Camera 6138",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781694,
+    "lng": -80.325452,
+    "image_url": "https://fl511.com/map/Cctv/6138",
+    "video_url": ""
+  },
+  {
+    "id": "6139",
+    "name": "Camera 6139",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.780764,
+    "lng": -80.312998,
+    "image_url": "https://fl511.com/map/Cctv/6139",
+    "video_url": ""
+  },
+  {
+    "id": "6140",
+    "name": "Camera 6140",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783575,
+    "lng": -80.303942,
+    "image_url": "https://fl511.com/map/Cctv/6140",
+    "video_url": ""
+  },
+  {
+    "id": "6141",
+    "name": "Camera 6141",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783816,
+    "lng": -80.289351,
+    "image_url": "https://fl511.com/map/Cctv/6141",
+    "video_url": ""
+  },
+  {
+    "id": "6142",
+    "name": "Camera 6142",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785381,
+    "lng": -80.278108,
+    "image_url": "https://fl511.com/map/Cctv/6142",
+    "video_url": ""
+  },
+  {
+    "id": "6143",
+    "name": "Camera 6143",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785903,
+    "lng": -80.264482,
+    "image_url": "https://fl511.com/map/Cctv/6143",
+    "video_url": ""
+  },
+  {
+    "id": "6144",
+    "name": "Camera 6144",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.786174,
+    "lng": -80.254182,
+    "image_url": "https://fl511.com/map/Cctv/6144",
+    "video_url": ""
+  },
+  {
+    "id": "6145",
+    "name": "Camera 6145",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785478,
+    "lng": -80.247938,
+    "image_url": "https://fl511.com/map/Cctv/6145",
+    "video_url": ""
+  },
+  {
+    "id": "6146",
+    "name": "Camera 6146",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785652,
+    "lng": -80.23899,
+    "image_url": "https://fl511.com/map/Cctv/6146",
+    "video_url": ""
+  },
+  {
+    "id": "6147",
+    "name": "Camera 6147",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.784048,
+    "lng": -80.233347,
+    "image_url": "https://fl511.com/map/Cctv/6147",
+    "video_url": ""
+  },
+  {
+    "id": "6148",
+    "name": "Camera 6148",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783797,
+    "lng": -80.22545,
+    "image_url": "https://fl511.com/map/Cctv/6148",
+    "video_url": ""
+  },
+  {
+    "id": "6149",
+    "name": "Camera 6149",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.664399,
+    "lng": -80.371898,
+    "image_url": "https://fl511.com/map/Cctv/6149",
+    "video_url": ""
+  },
+  {
+    "id": "6150",
+    "name": "Camera 6150",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.672133,
+    "lng": -80.364546,
+    "image_url": "https://fl511.com/map/Cctv/6150",
+    "video_url": ""
+  },
+  {
+    "id": "6151",
+    "name": "Camera 6151",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.679209,
+    "lng": -80.358227,
+    "image_url": "https://fl511.com/map/Cctv/6151",
+    "video_url": ""
+  },
+  {
+    "id": "6152",
+    "name": "Camera 6152",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.690369,
+    "lng": -80.3484,
+    "image_url": "https://fl511.com/map/Cctv/6152",
+    "video_url": ""
+  },
+  {
+    "id": "6153",
+    "name": "Camera 6153",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.701744,
+    "lng": -80.338459,
+    "image_url": "https://fl511.com/map/Cctv/6153",
+    "video_url": ""
+  },
+  {
+    "id": "6154",
+    "name": "Camera 6154",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.708037,
+    "lng": -80.334014,
+    "image_url": "https://fl511.com/map/Cctv/6154",
+    "video_url": ""
+  },
+  {
+    "id": "6155",
+    "name": "Camera 6155",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.718574,
+    "lng": -80.322494,
+    "image_url": "https://fl511.com/map/Cctv/6155",
+    "video_url": ""
+  },
+  {
+    "id": "6156",
+    "name": "Camera 6156",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.695291,
+    "lng": -80.343447,
+    "image_url": "https://fl511.com/map/Cctv/6156",
+    "video_url": ""
+  },
+  {
+    "id": "6157",
+    "name": "Camera 6157",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.695935,
+    "lng": -80.333644,
+    "image_url": "https://fl511.com/map/Cctv/6157",
+    "video_url": ""
+  },
+  {
+    "id": "6158",
+    "name": "Camera 6158",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.695064,
+    "lng": -80.327105,
+    "image_url": "https://fl511.com/map/Cctv/6158",
+    "video_url": ""
+  },
+  {
+    "id": "6159",
+    "name": "Camera 6159",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.695584,
+    "lng": -80.316714,
+    "image_url": "https://fl511.com/map/Cctv/6159",
+    "video_url": ""
+  },
+  {
+    "id": "6160",
+    "name": "Camera 6160",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.695059,
+    "lng": -80.305552,
+    "image_url": "https://fl511.com/map/Cctv/6160",
+    "video_url": ""
+  },
+  {
+    "id": "6161",
+    "name": "Camera 6161",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785034,
+    "lng": -80.294115,
+    "image_url": "https://fl511.com/map/Cctv/6161",
+    "video_url": ""
+  },
+  {
+    "id": "6162",
+    "name": "Camera 6162",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.782947,
+    "lng": -80.268752,
+    "image_url": "https://fl511.com/map/Cctv/6162",
+    "video_url": ""
+  },
+  {
+    "id": "6163",
+    "name": "Camera 6163",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785942,
+    "lng": -80.263688,
+    "image_url": "https://fl511.com/map/Cctv/6163",
+    "video_url": ""
+  },
+  {
+    "id": "6164",
+    "name": "Camera 6164",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.779527,
+    "lng": -80.317182,
+    "image_url": "https://fl511.com/map/Cctv/6164",
+    "video_url": ""
+  },
+  {
+    "id": "6165",
+    "name": "Camera 6165",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.780454,
+    "lng": -80.317268,
+    "image_url": "https://fl511.com/map/Cctv/6165",
+    "video_url": ""
+  },
+  {
+    "id": "6166",
+    "name": "Camera 6166",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.672086,
+    "lng": -80.370354,
+    "image_url": "https://fl511.com/map/Cctv/6166",
+    "video_url": ""
+  },
+  {
+    "id": "6167",
+    "name": "Camera 6167",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.677617,
+    "lng": -80.362823,
+    "image_url": "https://fl511.com/map/Cctv/6167",
+    "video_url": ""
+  },
+  {
+    "id": "6168",
+    "name": "Camera 6168",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.792822,
+    "lng": -80.264947,
+    "image_url": "https://fl511.com/map/Cctv/6168",
+    "video_url": ""
+  },
+  {
+    "id": "6169",
+    "name": "Camera 6169",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.7803,
+    "lng": -80.372257,
+    "image_url": "https://fl511.com/map/Cctv/6169",
+    "video_url": ""
+  },
+  {
+    "id": "6170",
+    "name": "Camera 6170",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.779913,
+    "lng": -80.320701,
+    "image_url": "https://fl511.com/map/Cctv/6170",
+    "video_url": ""
+  },
+  {
+    "id": "6171",
+    "name": "Camera 6171",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.780976,
+    "lng": -80.328383,
+    "image_url": "https://fl511.com/map/Cctv/6171",
+    "video_url": ""
+  },
+  {
+    "id": "6172",
+    "name": "Camera 6172",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78926,
+    "lng": -80.33682,
+    "image_url": "https://fl511.com/map/Cctv/6172",
+    "video_url": ""
+  },
+  {
+    "id": "6173",
+    "name": "Camera 6173",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.776911,
+    "lng": -80.312578,
+    "image_url": "https://fl511.com/map/Cctv/6173",
+    "video_url": ""
+  },
+  {
+    "id": "6174",
+    "name": "Camera 6174",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78315,
+    "lng": -80.31039,
+    "image_url": "https://fl511.com/map/Cctv/6174",
+    "video_url": ""
+  },
+  {
+    "id": "6175",
+    "name": "Camera 6175",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78256,
+    "lng": -80.319778,
+    "image_url": "https://fl511.com/map/Cctv/6175",
+    "video_url": ""
+  },
+  {
+    "id": "6176",
+    "name": "Camera 6176",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78397,
+    "lng": -80.31881,
+    "image_url": "https://fl511.com/map/Cctv/6176",
+    "video_url": ""
+  },
+  {
+    "id": "6177",
+    "name": "Camera 6177",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783133,
+    "lng": -80.34088,
+    "image_url": "https://fl511.com/map/Cctv/6177",
+    "video_url": ""
+  },
+  {
+    "id": "6178",
+    "name": "Camera 6178",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78311,
+    "lng": -80.33246,
+    "image_url": "https://fl511.com/map/Cctv/6178",
+    "video_url": ""
+  },
+  {
+    "id": "6179",
+    "name": "Camera 6179",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.812138,
+    "lng": -80.227339,
+    "image_url": "https://fl511.com/map/Cctv/6179",
+    "video_url": ""
+  },
+  {
+    "id": "6180",
+    "name": "Camera 6180",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.812608,
+    "lng": -80.217969,
+    "image_url": "https://fl511.com/map/Cctv/6180",
+    "video_url": ""
+  },
+  {
+    "id": "6181",
+    "name": "Camera 6181",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781227,
+    "lng": -80.349411,
+    "image_url": "https://fl511.com/map/Cctv/6181",
+    "video_url": ""
+  },
+  {
+    "id": "6182",
+    "name": "Camera 6182",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783217,
+    "lng": -80.298578,
+    "image_url": "https://fl511.com/map/Cctv/6182",
+    "video_url": ""
+  },
+  {
+    "id": "6183",
+    "name": "Camera 6183",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785381,
+    "lng": -80.256886,
+    "image_url": "https://fl511.com/map/Cctv/6183",
+    "video_url": ""
+  },
+  {
+    "id": "6184",
+    "name": "Camera 6184",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781498,
+    "lng": -80.229592,
+    "image_url": "https://fl511.com/map/Cctv/6184",
+    "video_url": ""
+  },
+  {
+    "id": "6185",
+    "name": "Camera 6185",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.774445,
+    "lng": -80.417582,
+    "image_url": "https://fl511.com/map/Cctv/6185",
+    "video_url": ""
+  },
+  {
+    "id": "6186",
+    "name": "Camera 6186",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781884,
+    "lng": -80.263645,
+    "image_url": "https://fl511.com/map/Cctv/6186",
+    "video_url": ""
+  },
+  {
+    "id": "6187",
+    "name": "Camera 6187",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.78635,
+    "lng": -80.3694,
+    "image_url": "https://fl511.com/map/Cctv/6187",
+    "video_url": ""
+  },
+  {
+    "id": "6188",
+    "name": "Camera 6188",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.779179,
+    "lng": -80.41817,
+    "image_url": "https://fl511.com/map/Cctv/6188",
+    "video_url": ""
+  },
+  {
+    "id": "6189",
+    "name": "Camera 6189",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.797321,
+    "lng": -80.264203,
+    "image_url": "https://fl511.com/map/Cctv/6189",
+    "video_url": ""
+  },
+  {
+    "id": "6190",
+    "name": "Camera 6190",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785014,
+    "lng": -80.295059,
+    "image_url": "https://fl511.com/map/Cctv/6190",
+    "video_url": ""
+  },
+  {
+    "id": "6191",
+    "name": "Camera 6191",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.786579,
+    "lng": -80.255191,
+    "image_url": "https://fl511.com/map/Cctv/6191",
+    "video_url": ""
+  },
+  {
+    "id": "6192",
+    "name": "Camera 6192",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.6719,
+    "lng": -80.372943,
+    "image_url": "https://fl511.com/map/Cctv/6192",
+    "video_url": ""
+  },
+  {
+    "id": "6193",
+    "name": "Camera 6193",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.686706,
+    "lng": -80.357952,
+    "image_url": "https://fl511.com/map/Cctv/6193",
+    "video_url": ""
+  },
+  {
+    "id": "6194",
+    "name": "Camera 6194",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.663267,
+    "lng": -80.372371,
+    "image_url": "https://fl511.com/map/Cctv/6194",
+    "video_url": ""
+  },
+  {
+    "id": "6195",
+    "name": "Camera 6195",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.674832,
+    "lng": -80.361442,
+    "image_url": "https://fl511.com/map/Cctv/6195",
+    "video_url": ""
+  },
+  {
+    "id": "6196",
+    "name": "Camera 6196",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.68191,
+    "lng": -80.357995,
+    "image_url": "https://fl511.com/map/Cctv/6196",
+    "video_url": ""
+  },
+  {
+    "id": "6197",
+    "name": "Camera 6197",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.695833,
+    "lng": -80.3251,
+    "image_url": "https://fl511.com/map/Cctv/6197",
+    "video_url": ""
+  },
+  {
+    "id": "6198",
+    "name": "Camera 6198",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.898746,
+    "lng": -80.315344,
+    "image_url": "https://fl511.com/map/Cctv/6198",
+    "video_url": ""
+  },
+  {
+    "id": "6199",
+    "name": "Camera 6199",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.897623,
+    "lng": -80.297119,
+    "image_url": "https://fl511.com/map/Cctv/6199",
+    "video_url": ""
+  },
+  {
+    "id": "6200",
+    "name": "Camera 6200",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.892218,
+    "lng": -80.278144,
+    "image_url": "https://fl511.com/map/Cctv/6200",
+    "video_url": ""
+  },
+  {
+    "id": "6201",
+    "name": "Camera 6201",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.650295,
+    "lng": -80.384477,
+    "image_url": "https://fl511.com/map/Cctv/6201",
+    "video_url": ""
+  },
+  {
+    "id": "6202",
+    "name": "Camera 6202",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.656568,
+    "lng": -80.378485,
+    "image_url": "https://fl511.com/map/Cctv/6202",
+    "video_url": ""
+  },
+  {
+    "id": "6203",
+    "name": "Camera 6203",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.7783,
+    "lng": -80.336513,
+    "image_url": "https://fl511.com/map/Cctv/6203",
+    "video_url": ""
+  },
+  {
+    "id": "6204",
+    "name": "Camera 6204",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.811308,
+    "lng": -80.252788,
+    "image_url": "https://fl511.com/map/Cctv/6204",
+    "video_url": ""
+  },
+  {
+    "id": "6205",
+    "name": "Camera 6205",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783585,
+    "lng": -80.413484,
+    "image_url": "https://fl511.com/map/Cctv/6205",
+    "video_url": ""
+  },
+  {
+    "id": "6206",
+    "name": "Camera 6206",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783932,
+    "lng": -80.397906,
+    "image_url": "https://fl511.com/map/Cctv/6206",
+    "video_url": ""
+  },
+  {
+    "id": "6207",
+    "name": "Camera 6207",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.782348,
+    "lng": -80.389688,
+    "image_url": "https://fl511.com/map/Cctv/6207",
+    "video_url": ""
+  },
+  {
+    "id": "6208",
+    "name": "Camera 6208",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.779334,
+    "lng": -80.375697,
+    "image_url": "https://fl511.com/map/Cctv/6208",
+    "video_url": ""
+  },
+  {
+    "id": "6209",
+    "name": "Camera 6209",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.782348,
+    "lng": -80.326709,
+    "image_url": "https://fl511.com/map/Cctv/6209",
+    "video_url": ""
+  },
+  {
+    "id": "6210",
+    "name": "Camera 6210",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.780725,
+    "lng": -80.322117,
+    "image_url": "https://fl511.com/map/Cctv/6210",
+    "video_url": ""
+  },
+  {
+    "id": "6211",
+    "name": "Camera 6211",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.779759,
+    "lng": -80.312483,
+    "image_url": "https://fl511.com/map/Cctv/6211",
+    "video_url": ""
+  },
+  {
+    "id": "6212",
+    "name": "Camera 6212",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781343,
+    "lng": -80.3593,
+    "image_url": "https://fl511.com/map/Cctv/6212",
+    "video_url": ""
+  },
+  {
+    "id": "6213",
+    "name": "Camera 6213",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.652552,
+    "lng": -80.382692,
+    "image_url": "https://fl511.com/map/Cctv/6213",
+    "video_url": ""
+  },
+  {
+    "id": "6214",
+    "name": "Camera 6214",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.655492,
+    "lng": -80.379903,
+    "image_url": "https://fl511.com/map/Cctv/6214",
+    "video_url": ""
+  },
+  {
+    "id": "6215",
+    "name": "Camera 6215",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.649244,
+    "lng": -80.390717,
+    "image_url": "https://fl511.com/map/Cctv/6215",
+    "video_url": ""
+  },
+  {
+    "id": "6216",
+    "name": "Camera 6216",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.779411,
+    "lng": -80.222768,
+    "image_url": "https://fl511.com/map/Cctv/6216",
+    "video_url": ""
+  },
+  {
+    "id": "6217",
+    "name": "Camera 6217",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783063,
+    "lng": -80.222768,
+    "image_url": "https://fl511.com/map/Cctv/6217",
+    "video_url": ""
+  },
+  {
+    "id": "6218",
+    "name": "Camera 6218",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.787333,
+    "lng": -80.208778,
+    "image_url": "https://fl511.com/map/Cctv/6218",
+    "video_url": ""
+  },
+  {
+    "id": "6219",
+    "name": "Camera 6219",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.782941,
+    "lng": -80.394083,
+    "image_url": "https://fl511.com/map/Cctv/6219",
+    "video_url": ""
+  },
+  {
+    "id": "6220",
+    "name": "Camera 6220",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.7803,
+    "lng": -80.380568,
+    "image_url": "https://fl511.com/map/Cctv/6220",
+    "video_url": ""
+  },
+  {
+    "id": "6221",
+    "name": "Camera 6221",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781575,
+    "lng": -80.392069,
+    "image_url": "https://fl511.com/map/Cctv/6221",
+    "video_url": ""
+  },
+  {
+    "id": "6222",
+    "name": "Camera 6222",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781826,
+    "lng": -80.389065,
+    "image_url": "https://fl511.com/map/Cctv/6222",
+    "video_url": ""
+  },
+  {
+    "id": "6223",
+    "name": "Camera 6223",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.713814,
+    "lng": -80.3301,
+    "image_url": "https://fl511.com/map/Cctv/6223",
+    "video_url": ""
+  },
+  {
+    "id": "6224",
+    "name": "Camera 6224",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783044,
+    "lng": -80.409021,
+    "image_url": "https://fl511.com/map/Cctv/6224",
+    "video_url": ""
+  },
+  {
+    "id": "6225",
+    "name": "Camera 6225",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783044,
+    "lng": -80.227382,
+    "image_url": "https://fl511.com/map/Cctv/6225",
+    "video_url": ""
+  },
+  {
+    "id": "6226",
+    "name": "Camera 6226",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.782387,
+    "lng": -80.327117,
+    "image_url": "https://fl511.com/map/Cctv/6226",
+    "video_url": ""
+  },
+  {
+    "id": "6227",
+    "name": "Camera 6227",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781652,
+    "lng": -80.225107,
+    "image_url": "https://fl511.com/map/Cctv/6227",
+    "video_url": ""
+  },
+  {
+    "id": "6228",
+    "name": "Camera 6228",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.781633,
+    "lng": -80.225858,
+    "image_url": "https://fl511.com/map/Cctv/6228",
+    "video_url": ""
+  },
+  {
+    "id": "6229",
+    "name": "Camera 6229",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783159,
+    "lng": -80.225257,
+    "image_url": "https://fl511.com/map/Cctv/6229",
+    "video_url": ""
+  },
+  {
+    "id": "6230",
+    "name": "Camera 6230",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.785285,
+    "lng": -80.215065,
+    "image_url": "https://fl511.com/map/Cctv/6230",
+    "video_url": ""
+  },
+  {
+    "id": "6231",
+    "name": "Camera 6231",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.782193,
+    "lng": -80.308771,
+    "image_url": "https://fl511.com/map/Cctv/6231",
+    "video_url": ""
+  },
+  {
+    "id": "6232",
+    "name": "Camera 6232",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.783758,
+    "lng": -80.273923,
+    "image_url": "https://fl511.com/map/Cctv/6232",
+    "video_url": ""
+  },
+  {
+    "id": "6233",
+    "name": "Camera 6233",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.8121611082988,
+    "lng": -80.2443906547871,
+    "image_url": "https://fl511.com/map/Cctv/6233",
+    "video_url": ""
+  },
+  {
+    "id": "6234",
+    "name": "Camera 6234",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.81228,
+    "lng": -80.213824,
+    "image_url": "https://fl511.com/map/Cctv/6234",
+    "video_url": ""
+  },
+  {
+    "id": "6235",
+    "name": "Camera 6235",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.901427,
+    "lng": -80.385679,
+    "image_url": "https://fl511.com/map/Cctv/6235",
+    "video_url": ""
+  },
+  {
+    "id": "6236",
+    "name": "Camera 6236",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.896865,
+    "lng": -80.379428,
+    "image_url": "https://fl511.com/map/Cctv/6236",
+    "video_url": ""
+  },
+  {
+    "id": "6237",
+    "name": "Camera 6237",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.890895,
+    "lng": -80.371726,
+    "image_url": "https://fl511.com/map/Cctv/6237",
+    "video_url": ""
+  },
+  {
+    "id": "6238",
+    "name": "Camera 6238",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.810245,
+    "lng": -80.324499,
+    "image_url": "https://fl511.com/map/Cctv/6238",
+    "video_url": ""
+  },
+  {
+    "id": "6239",
+    "name": "Camera 6239",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.807174,
+    "lng": -80.322353,
+    "image_url": "https://fl511.com/map/Cctv/6239",
+    "video_url": ""
+  },
+  {
+    "id": "6240",
+    "name": "Camera 6240",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.807892,
+    "lng": -80.321579,
+    "image_url": "https://fl511.com/map/Cctv/6240",
+    "video_url": ""
+  },
+  {
+    "id": "6241",
+    "name": "Camera 6241",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.809284,
+    "lng": -80.32515,
+    "image_url": "https://fl511.com/map/Cctv/6241",
+    "video_url": ""
+  },
+  {
+    "id": "6242",
+    "name": "Camera 6242",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.80975,
+    "lng": -80.315994,
+    "image_url": "https://fl511.com/map/Cctv/6242",
+    "video_url": ""
+  },
+  {
+    "id": "6243",
+    "name": "Camera 6243",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.964583,
+    "lng": -80.172917,
+    "image_url": "https://fl511.com/map/Cctv/6243",
+    "video_url": ""
+  },
+  {
+    "id": "6244",
+    "name": "Camera 6244",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.940563,
+    "lng": -80.184814,
+    "image_url": "https://fl511.com/map/Cctv/6244",
+    "video_url": ""
+  },
+  {
+    "id": "6245",
+    "name": "Camera 6245",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.951022,
+    "lng": -80.180206,
+    "image_url": "https://fl511.com/map/Cctv/6245",
+    "video_url": ""
+  },
+  {
+    "id": "6246",
+    "name": "Camera 6246",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.928132,
+    "lng": -80.196172,
+    "image_url": "https://fl511.com/map/Cctv/6246",
+    "video_url": ""
+  },
+  {
+    "id": "6247",
+    "name": "Camera 6247",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.939389,
+    "lng": -80.205163,
+    "image_url": "https://fl511.com/map/Cctv/6247",
+    "video_url": ""
+  },
+  {
+    "id": "6248",
+    "name": "Camera 6248",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 26.345498,
+    "lng": -80.118521,
+    "image_url": "https://fl511.com/map/Cctv/6248",
+    "video_url": ""
+  },
+  {
+    "id": "6249",
+    "name": "Camera 6249",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 25.771726,
+    "lng": -80.19034,
+    "image_url": "https://fl511.com/map/Cctv/6249",
+    "video_url": ""
+  },
+  {
+    "id": "6250",
+    "name": "Camera 6250",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 26.599961,
+    "lng": -80.173717,
+    "image_url": "https://fl511.com/map/Cctv/6250",
+    "video_url": ""
+  },
+  {
+    "id": "6251",
+    "name": "Camera 6251",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 26.608462,
+    "lng": -80.173373,
+    "image_url": "https://fl511.com/map/Cctv/6251",
+    "video_url": ""
+  },
+  {
+    "id": "6252",
+    "name": "Camera 6252",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 26.254989,
+    "lng": -80.297056,
+    "image_url": "https://fl511.com/map/Cctv/6252",
+    "video_url": ""
+  },
+  {
+    "id": "6253",
+    "name": "Camera 6253",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 26.274588,
+    "lng": -80.13595,
+    "image_url": "https://fl511.com/map/Cctv/6253",
+    "video_url": ""
+  },
+  {
+    "id": "6254",
+    "name": "Camera 6254",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 26.231727,
+    "lng": -80.138353,
+    "image_url": "https://fl511.com/map/Cctv/6254",
+    "video_url": ""
+  },
+  {
+    "id": "6255",
+    "name": "Camera 6255",
+    "route": "",
+    "jurisdiction": "",
+    "lat": 26.317664,
+    "lng": -80.153017,
+    "image_url": "https://fl511.com/map/Cctv/6255",
     "video_url": ""
   }
 ]
