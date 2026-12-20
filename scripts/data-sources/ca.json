@@ -26847,7 +26847,7 @@
     "lat": 37.55603,
     "lng": -120.91585,
     "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/14nbsr99sofaithhomerdoc/14nbsr99sofaithhomerdoc.jpg",
-    "video_url": "https://wzmedia.dot.ca.gov/D10/STA_NB99_FaithHomeRdOCRwis.stream/playlist.m3u8"
+    "video_url": "https://wzmedia.dot.ca.gov/D10/STA_NB99_SO_FaithHomeRdOC.stream/playlist.m3u8"
   },
   {
     "id": "d10_15",
@@ -35931,12 +35931,12 @@
   },
   {
     "id": "d1_286",
-    "name": "US-101: Jacobs/Airport",
+    "name": "US-101: Jacobs (North)",
     "route": "US-101",
     "jurisdiction": "Humboldt",
     "lat": 40.805407,
     "lng": -124.122543,
-    "image_url": "https://cwwp2.dot.ca.gov/data/d1/cctv/image/us101jacobsairport/us101jacobsairport.jpg",
+    "image_url": "https://cwwp2.dot.ca.gov/data/d1/cctv/image/us101jacobsnorth/us101jacobsnorth.jpg",
     "video_url": ""
   },
   {
@@ -36271,33 +36271,33 @@
   },
   {
     "id": "d7_1251",
-    "name": "SR-1 : (966) Anaheim Street / Santa Fe Ave",
-    "route": "SR-1",
+    "name": "I-710 : (966) Anaheim Street / Santa Fe Ave",
+    "route": "I-710",
     "jurisdiction": "Los Angeles",
     "lat": 33.782936,
     "lng": -118.215354,
-    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr1966anaheimstreetsantafeave/sr1966anaheimstreetsantafeave.jpg",
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i710966anaheimstreetsantafeave/i710966anaheimstreetsantafeave.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D7/CCTV-966.stream/playlist.m3u8"
   },
   {
     "id": "d7_1252",
-    "name": "SR-47 : (961) Pier S Ave",
-    "route": "SR-47",
+    "name": "I-710 : (961) Pier S Ave/SR-47",
+    "route": "I-710",
     "jurisdiction": "Los Angeles",
     "lat": 33.758343,
     "lng": -118.24054,
-    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr47961piersave/sr47961piersave.jpg",
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i710961piersavesr47/i710961piersavesr47.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D7/CCTV-961.stream/playlist.m3u8"
   },
   {
     "id": "d7_1253",
     "name": "SR-1 : (962) Pacific Coast Hwy",
-    "route": "I-5",
+    "route": "SR-1",
     "jurisdiction": "Los Angeles",
     "lat": 33.790084,
     "lng": -118.225405,
     "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/sr1962pacificcoasthwy/sr1962pacificcoasthwy.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D7/CCTV-962.stream/playlist.m3u8"
   },
   {
     "id": "d7_1254",
@@ -36307,7 +36307,7 @@
     "lat": 33.746615,
     "lng": -118.29215,
     "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/i110963route47gaffeyst/i110963route47gaffeyst.jpg",
-    "video_url": ""
+    "video_url": "https://wzmedia.dot.ca.gov/D7/CCTV-963.stream/playlist.m3u8"
   },
   {
     "id": "d7_1255",
@@ -36348,5 +36348,175 @@
     "lng": -122.38573,
     "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvd04i80attowerw2xupperdeck/tvd04i80attowerw2xupperdeck.jpg",
     "video_url": ""
+  },
+  {
+    "id": "d1_293",
+    "name": "SR-211: Fernbridge S (Looking North)",
+    "route": "SR-211",
+    "jurisdiction": "Humboldt",
+    "lat": 40.60965,
+    "lng": -124.205526,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d1/cctv/image/sr211fernbridgeslookingnorth/sr211fernbridgeslookingnorth.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1257",
+    "name": "CAM at PCH and Wilmington Blvd",
+    "route": "SR-1",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.790403645550775,
+    "lng": -118.275438046545,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatpchandwilmingtonblvd/camatpchandwilmingtonblvd.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1258",
+    "name": "CAM at SR-47 & Harbor Blvd",
+    "route": "SR-47",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.748800970850525,
+    "lng": -118.2807075,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatsr47harborblvd/camatsr47harborblvd.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1259",
+    "name": "CAM at Henry Ford Ave & Anaheim St",
+    "route": "SR-47",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.781215328739414,
+    "lng": -118.2423108,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camathenryfordaveanaheimst/camathenryfordaveanaheimst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1260",
+    "name": "CAM at W Channel St & E/O N Gaffey St",
+    "route": "I-110",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.75388605488542,
+    "lng": -118.291795,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatwchannelsteongaffeyst/camatwchannelsteongaffeyst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1261",
+    "name": "CAM at Farragut Ave & N/O Anaheim St",
+    "route": "SR-103",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.78230086831455,
+    "lng": -118.2282856,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatfarragutavenoanaheimst/camatfarragutavenoanaheimst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1262",
+    "name": "CAM at E Harry Bridges Blvd",
+    "route": "SR-1",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.77153223529543,
+    "lng": -118.2559501,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camateharrybridgesblvd/camateharrybridgesblvd.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1263",
+    "name": "CAM at Alameda St & S/O Anaheim St",
+    "route": "SR-1",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.78054044809569,
+    "lng": -118.2453213,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatalamedastsoanaheimst/camatalamedastsoanaheimst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1264",
+    "name": "CAM at I-110 & SR-47 & Gaffey St",
+    "route": "I-110",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.74613,
+    "lng": -118.292416,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camati110sr47gaffeyst/camati110sr47gaffeyst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1265",
+    "name": "CAM at Wilmington Blvd & Anaheim St",
+    "route": "SR-1",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.77926288419445,
+    "lng": -118.274488,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatwilmingtonblvdanaheimst/camatwilmingtonblvdanaheimst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1266",
+    "name": "CAM at N Pacific Ave & N Front St",
+    "route": "SR-47",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.75086568,
+    "lng": -118.2869472,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatnpacificavenfrontst/camatnpacificavenfrontst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1267",
+    "name": "CAM at Terminal Island (TI) Fwy Ramps/Pier A/Henry Ford",
+    "route": "SR-47",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.776924049500614,
+    "lng": -118.2408942,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatterminalislandtifwyrampspierahenryford/camatterminalislandtifwyrampspierahenryford.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1268",
+    "name": "CAM at Anaheim St & Avalon Blvd",
+    "route": "SR-1",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.78013489,
+    "lng": -118.2609785,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatanaheimstavalonblvd/camatanaheimstavalonblvd.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1269",
+    "name": "CAM at Lomita Blvd & Wilmington Blvd & Main St",
+    "route": "SR-1",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.798498050289595,
+    "lng": -118.2759362,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatlomitablvdwilmingtonblvdmainst/camatlomitablvdwilmingtonblvdmainst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1270",
+    "name": "CAM at Henry Ford & S/O E Anaheim St",
+    "route": "SR-47",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.77859354312101,
+    "lng": -118.2417532,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camathenryfordsoeanaheimst/camathenryfordsoeanaheimst.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d7_1271",
+    "name": "CAM at W Harry Bridges Blvd & John S Gibson Blvd",
+    "route": "I-110",
+    "jurisdiction": "Los Angeles",
+    "lat": 33.77149211028322,
+    "lng": -118.2793451,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d7/cctv/image/camatwharrybridgesblvdjohnsgibsonblvd/camatwharrybridgesblvdjohnsgibsonblvd.jpg",
+    "video_url": ""
+  },
+  {
+    "id": "d10_161",
+    "name": "56 - Winton Parkway",
+    "route": "SR-99",
+    "jurisdiction": "Merced",
+    "lat": 37.37458257,
+    "lng": -120.684798,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/56wintonparkway/56wintonparkway.jpg",
+    "video_url": "https://wzmedia.dot.ca.gov/D10/MER_SB99_WintonParkway.stream/playlist.m3u8"
   }
 ]

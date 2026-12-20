@@ -2941,23 +2941,23 @@
   },
   {
     "id": "298",
-    "name": "Camera 298",
+    "name": "US 12/18 at E of Seminole Hwy (Flex)",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/298",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1234",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0158/playlist.m3u8"
   },
   {
     "id": "299",
-    "name": "Camera 299",
+    "name": "US 12/18 at W of Seminole Hwy (Flex)",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/299",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1235",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0157/playlist.m3u8"
   },
   {
     "id": "300",
@@ -2971,13 +2971,13 @@
   },
   {
     "id": "301",
-    "name": "I-41/43/894 at 27th St",
+    "name": "Camera 301",
     "route": "",
     "jurisdiction": "",
     "lat": 42.962159,
     "lng": -87.948143,
-    "image_url": "https://511wi.gov/map/Cctv/1237",
-    "video_url": "https://cctv1.dot.wi.gov/rtplive/CCTV-40-0024/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/301",
+    "video_url": ""
   },
   {
     "id": "302",
@@ -2991,33 +2991,33 @@
   },
   {
     "id": "303",
-    "name": "Camera 303",
+    "name": "US 12/14 at W of Verona Rd (Flex)",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/303",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1239",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0154/playlist.m3u8"
   },
   {
     "id": "304",
-    "name": "Camera 304",
+    "name": "US 12/14 at W of SW Commuter Path (Flex)",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/304",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1240",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0153/playlist.m3u8"
   },
   {
     "id": "305",
-    "name": "US 12/14 at Whitney Way (Flex)",
+    "name": "Camera 305",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/1241",
-    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0151/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/305",
+    "video_url": ""
   },
   {
     "id": "306",
@@ -3041,13 +3041,13 @@
   },
   {
     "id": "308",
-    "name": "Camera 308",
+    "name": "US 12/18 at W of Rimrock Rd (Flex)",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/308",
-    "video_url": ""
+    "image_url": "https://511wi.gov/map/Cctv/1244",
+    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0169/playlist.m3u8"
   },
   {
     "id": "309",
@@ -3081,33 +3081,33 @@
   },
   {
     "id": "312",
-    "name": "I-41/43/894 at 51st St",
+    "name": "Camera 312",
     "route": "",
     "jurisdiction": "",
     "lat": 42.962419,
     "lng": -87.979219,
-    "image_url": "https://511wi.gov/map/Cctv/1248",
-    "video_url": "https://cctv1.dot.wi.gov/rtplive/CCTV-40-0223/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/312",
+    "video_url": ""
   },
   {
     "id": "313",
-    "name": "US 12/18 at E of Fish Hatchery Rd (Flex)",
+    "name": "Camera 313",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/1249",
-    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0165/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/313",
+    "video_url": ""
   },
   {
     "id": "314",
-    "name": "US 12/18 at Fish Hatchery Rd (Flex)",
+    "name": "Camera 314",
     "route": "",
     "jurisdiction": "",
     "lat": 0.0,
     "lng": 0.0,
-    "image_url": "https://511wi.gov/map/Cctv/1250",
-    "video_url": "https://cctv2.dot.wi.gov/rtplive/CCTV-13-0164/playlist.m3u8"
+    "image_url": "https://511wi.gov/map/Cctv/314",
+    "video_url": ""
   },
   {
     "id": "315",
