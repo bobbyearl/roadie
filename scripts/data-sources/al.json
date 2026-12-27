@@ -13993,5 +13993,15 @@
     "lng": -86.74041,
     "image_url": "https://api.algotraffic.com/v4/Cameras/31472/snapshot.jpg",
     "video_url": "https://cdn3.wowza.com/5/a1dpQ3BEeW15ZE1l/bhm-fastly/bhm-cam-65-228.9.stream/playlist.m3u8"
+  },
+  {
+    "id": "31569",
+    "name": "US 280 @ Grandview Pkwy",
+    "route": "US 280",
+    "jurisdiction": "Jefferson",
+    "lat": 33.43579,
+    "lng": -86.71907,
+    "image_url": "https://api.algotraffic.com/v4/Cameras/31569/snapshot.jpg",
+    "video_url": "https://cdn3.wowza.com/5/a1dpQ3BEeW15ZE1l/bhm-fastly/bhm-cam-280-5.1.stream/playlist.m3u8"
   }
 ]
