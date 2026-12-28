@@ -46648,5 +46648,25 @@
     "lng": -75.92030820276369,
     "image_url": "https://public.carsprogram.org/cameras/NYSDOT/R9_001A.flv.png",
     "video_url": ""
+  },
+  {
+    "id": "36156",
+    "name": "HRP at Exit 12 Mamaroneck Rd MM 12.24 SB",
+    "route": "907W",
+    "jurisdiction": "NYSDOT",
+    "lat": 40.97693115853999,
+    "lng": -73.757840570716,
+    "image_url": "https://public.carsprogram.org/cameras/NYSDOT/R8_041.flv.png",
+    "video_url": ""
+  },
+  {
+    "id": "36157",
+    "name": "North Chestnut St at Andrews St & University Ave",
+    "route": "Unknown",
+    "jurisdiction": "NYSDOT",
+    "lat": 43.161256,
+    "lng": -77.60293,
+    "image_url": "https://public.carsprogram.org/cameras/NYSDOT/R4_244.flv.png",
+    "video_url": ""
   }
 ]

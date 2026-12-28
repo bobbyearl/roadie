@@ -36518,5 +36518,15 @@
     "lng": -120.684798,
     "image_url": "https://cwwp2.dot.ca.gov/data/d10/cctv/image/56wintonparkway/56wintonparkway.jpg",
     "video_url": "https://wzmedia.dot.ca.gov/D10/MER_SB99_WintonParkway.stream/playlist.m3u8"
+  },
+  {
+    "id": "d4_817",
+    "name": "TVB82 -- I-280 : AT WESTBOROUGH NB LOOP OR",
+    "route": "I-280",
+    "jurisdiction": "San Francisco",
+    "lat": 37.64525,
+    "lng": -122.44879,
+    "image_url": "https://cwwp2.dot.ca.gov/data/d4/cctv/image/tvb82i280atwestboroughnbloopor/tvb82i280atwestboroughnbloopor.jpg",
+    "video_url": ""
   }
 ]

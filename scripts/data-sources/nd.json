@@ -7284,7 +7284,7 @@
     "name": "Fargo - North (I 29 MP 61.408) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.82044,
+    "lat": 46.82047,
     "lng": -96.84002,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP61.408Fargo40thAveNorth.jpg",
     "video_url": ""
@@ -7294,7 +7294,7 @@
     "name": "Fargo - East (I 29 MP 61.408) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.82044,
+    "lat": 46.82047,
     "lng": -96.84002,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP61.408Fargo40thAveEast.jpg",
     "video_url": ""
@@ -7304,7 +7304,7 @@
     "name": "Fargo - South (I 29 MP 61.408) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.82044,
+    "lat": 46.82047,
     "lng": -96.84002,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP61.408Fargo40thAveSouth.jpg",
     "video_url": ""
@@ -7314,7 +7314,7 @@
     "name": "Fargo - Pavement (I 29 MP 61.408) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.82044,
+    "lat": 46.82047,
     "lng": -96.84002,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP61.408Fargo40thAvePavement.jpg",
     "video_url": ""
@@ -7324,8 +7324,8 @@
     "name": "Fargo - North (I 29 MP 64.725) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.86629,
-    "lng": -96.84232,
+    "lat": 46.8663,
+    "lng": -96.84231,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP64.725FargoNorthof9thAveNorth.jpg",
     "video_url": ""
   },
@@ -7334,8 +7334,8 @@
     "name": "Fargo - East (I 29 MP 64.725) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.86629,
-    "lng": -96.84232,
+    "lat": 46.8663,
+    "lng": -96.84231,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP64.725FargoNorthof9thAveEast.jpg\r\n\r\n",
     "video_url": ""
   },
@@ -7344,8 +7344,8 @@
     "name": "Fargo - South (I 29 MP 64.725) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.86629,
-    "lng": -96.84232,
+    "lat": 46.8663,
+    "lng": -96.84231,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP64.725FargoNorthof9thAveSouth.jpg",
     "video_url": ""
   },
@@ -7354,8 +7354,8 @@
     "name": "Fargo -  West (I 29 MP 64.725) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.86629,
-    "lng": -96.84232,
+    "lat": 46.8663,
+    "lng": -96.84231,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP64.725FargoNorthof9thAveWest.jpg",
     "video_url": ""
   },
@@ -7364,8 +7364,8 @@
     "name": "Fargo -  Pavement (I 29 MP 64.725) - NDDOT",
     "route": "",
     "jurisdiction": "Fargo Area",
-    "lat": 46.86629,
-    "lng": -96.84232,
+    "lat": 46.8663,
+    "lng": -96.84231,
     "image_url": "https://www.dot.nd.gov/travel-info/cameras/I29RP64.725FargoNorthof9thAvePavement.jpg",
     "video_url": ""
   },
